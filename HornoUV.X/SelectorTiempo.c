@@ -35,7 +35,6 @@ int min15=450;
 
 
 void TiempoProgramado(void) {
-    
     if(SelTiempo_GetValue()==0){
         Cont=Cont+1;
     }
@@ -83,3 +82,13 @@ void TiempoProgramado(void) {
             break;       
         }
 }
+
+void Operando(void){
+    for(a=0; a < Cont2 ; a++){
+        LedOperando_SetHigh();
+        RetSeg(1);
+        LedOperando_SetLow();
+        RetSeg(1);
+    }
+}
+

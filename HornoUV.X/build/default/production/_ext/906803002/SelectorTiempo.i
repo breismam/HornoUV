@@ -5366,15 +5366,16 @@ void PIN_MANAGER_IOC(void);
 # 83 "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.h"
 int Cont2;
 int Cont;
+int a;
 
-# 22 "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c"
+# 31 "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c"
 int tiempo1=100;
-int min5=5;
-int min10=10;
-int min15=15;
+int min5=150;
+int min10=300;
+int min15=450;
+
 
 void TiempoProgramado(void) {
-
 if(PORTBbits.RB1==0){
 Cont=Cont+1;
 }
@@ -5422,3 +5423,13 @@ RetmilSeg(10);
 break;
 }
 }
+
+void Operando(void){
+for(a=0; a < Cont2 ; a++){
+do { LATDbits.LATD7 = 1; } while(0);
+RetSeg(1);
+do { LATDbits.LATD7 = 0; } while(0);
+RetSeg(1);
+}
+}
+

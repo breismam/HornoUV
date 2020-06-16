@@ -21,7 +21,7 @@ Version 3.2 HI-TECH Software Intermediate Code
 [n S30 . . ]
 "508
 [v _PORTBbits `VS30 ~T0 @X0 0 e@13 ]
-"49 main.c
+"52 main.c
 [v _TiempoProgramado `(v ~T0 @X0 0 ef ]
 "2419 C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\pic16f1937.h
 [s S116 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
@@ -31,20 +31,9 @@ Version 3.2 HI-TECH Software Intermediate Code
 [n S115 . . ]
 "2430
 [v _LATBbits `VS115 ~T0 @X0 0 e@269 ]
-"2543
-[s S120 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S120 . LATD0 LATD1 LATD2 LATD3 LATD4 LATD5 LATD6 LATD7 ]
-"2553
-[s S121 :8 `uc 1 ]
-[n S121 . LATD ]
-"2542
-[u S119 `S120 1 `S121 1 ]
-[n S119 . . . ]
-"2557
-[v _LATDbits `VS119 ~T0 @X0 0 e@271 ]
-"89 Retardos.h
-[v _RetMin `(i ~T0 @X0 0 ef1`i ]
-"91
+"53 main.c
+[v _Operando `(v ~T0 @X0 0 ef ]
+"91 Retardos.h
 [v _RetmilSeg `(i ~T0 @X0 0 ef1`i ]
 "44 main.c
 [p n 520 ]
@@ -3432,86 +3421,93 @@ Version 3.2 HI-TECH Software Intermediate Code
 "84
 [v _Cont `i ~T0 @X0 1 e ]
 [; ;SelectorTiempo.h: 84: int Cont;
-[; ;main.c: 49: void TiempoProgramado(void);
+"85
+[v _a `i ~T0 @X0 1 e ]
+[; ;SelectorTiempo.h: 85: int a;
+[; ;main.c: 52: void TiempoProgramado(void);
+[; ;main.c: 53: void Operando(void);
 [v $root$_main `(v ~T0 @X0 0 e ]
-"53 main.c
+"58 main.c
 [v _main `(v ~T0 @X0 1 ef ]
-"54
+"59
 {
-[; ;main.c: 53: void main(void)
-[; ;main.c: 54: {
+[; ;main.c: 58: void main(void)
+[; ;main.c: 59: {
 [e :U _main ]
 [f ]
-[; ;main.c: 56: SYSTEM_Initialize();
-"56
+[; ;main.c: 61: SYSTEM_Initialize();
+"61
 [e ( _SYSTEM_Initialize ..  ]
-[; ;main.c: 62: (INTCONbits.GIE = 1);
-"62
+[; ;main.c: 67: (INTCONbits.GIE = 1);
+"67
 [e = . . _INTCONbits 0 7 -> -> 1 `i `uc ]
-[; ;main.c: 65: (INTCONbits.PEIE = 1);
-"65
+[; ;main.c: 70: (INTCONbits.PEIE = 1);
+"70
 [e = . . _INTCONbits 0 6 -> -> 1 `i `uc ]
-[; ;main.c: 73: while (1)
-"73
+[; ;main.c: 78: while (1)
+"78
 [e :U 380 ]
-[; ;main.c: 74: {
-"74
+[; ;main.c: 79: {
+"79
 {
-[; ;main.c: 76: if(PORTBbits.RB5==1 && PORTBbits.RB0==1){
-"76
+[; ;main.c: 81: if(PORTBbits.RB5==1 && PORTBbits.RB0==1){
+"81
 [e $ ! && == -> . . _PORTBbits 0 5 `i -> 1 `i == -> . . _PORTBbits 0 0 `i -> 1 `i 382  ]
 {
-[; ;main.c: 78: TiempoProgramado();
-"78
+[; ;main.c: 83: TiempoProgramado();
+"83
 [e ( _TiempoProgramado ..  ]
-[; ;main.c: 79: if (Cont2!=0 && PORTBbits.RB2==0) {
-"79
+[; ;main.c: 84: if (Cont2!=0 && PORTBbits.RB2==0) {
+"84
 [e $ ! && != _Cont2 -> 0 `i == -> . . _PORTBbits 0 2 `i -> 0 `i 383  ]
 {
-[; ;main.c: 80: do { LATBbits.LATB3 = 1; } while(0);
-"80
+[; ;main.c: 85: do { LATBbits.LATB3 = 1; } while(0);
+"85
 [e :U 386 ]
 {
 [e = . . _LATBbits 0 3 -> -> 1 `i `uc ]
 }
 [e :U 385 ]
-[; ;main.c: 81: do { LATDbits.LATD7 = 1; } while(0);
-"81
+[; ;main.c: 86: Operando();
+"86
+[e ( _Operando ..  ]
+[; ;main.c: 87: do { LATBbits.LATB3 = 0; } while(0);
+"87
 [e :U 389 ]
 {
-[e = . . _LATDbits 0 7 -> -> 1 `i `uc ]
+[e = . . _LATBbits 0 3 -> -> 0 `i `uc ]
 }
 [e :U 388 ]
-[; ;main.c: 82: RetMin(Cont2);
-"82
-[e ( _RetMin (1 _Cont2 ]
-"83
-}
-[; ;main.c: 83: }
-[e $U 390  ]
-"84
-[e :U 383 ]
-[; ;main.c: 84: else{
-{
-"86
-}
-[e :U 390 ]
-[; ;main.c: 86: }
-[; ;main.c: 87: RetmilSeg(100);
-"87
-[e ( _RetmilSeg (1 -> 100 `i ]
+[; ;main.c: 88: Cont2=0;
 "88
-}
-[e :U 382 ]
+[e = _Cont2 -> 0 `i ]
 "89
 }
+[; ;main.c: 89: }
+[e $U 390  ]
+"90
+[e :U 383 ]
+[; ;main.c: 90: else{
+{
+"92
+}
+[e :U 390 ]
+[; ;main.c: 92: }
+[; ;main.c: 93: RetmilSeg(100);
+"93
+[e ( _RetmilSeg (1 -> 100 `i ]
+"94
+}
+[e :U 382 ]
+"95
+}
 [e :U 379 ]
-"73
+"78
 [e $U 380  ]
 [e :U 381 ]
-[; ;main.c: 88: }
-[; ;main.c: 89: }
-[; ;main.c: 90: }
-"90
+[; ;main.c: 94: }
+[; ;main.c: 95: }
+[; ;main.c: 96: }
+"96
 [e :UE 378 ]
 }

@@ -5533,23 +5533,25 @@ int RetmicroSeg(int a);
 # 83 "SelectorTiempo.h"
 int Cont2;
 int Cont;
+int a;
 
-# 49 "main.c"
+# 52 "main.c"
 void TiempoProgramado(void);
+void Operando(void);
 
-# 53
+# 58
 void main(void)
 {
 
 SYSTEM_Initialize();
 
-# 62
+# 67
 (INTCONbits.GIE = 1);
 
 
 (INTCONbits.PEIE = 1);
 
-# 73
+# 78
 while (1)
 {
 
@@ -5558,8 +5560,9 @@ if(PORTBbits.RB5==1 && PORTBbits.RB0==1){
 TiempoProgramado();
 if (Cont2!=0 && PORTBbits.RB2==0) {
 do { LATBbits.LATB3 = 1; } while(0);
-do { LATDbits.LATD7 = 1; } while(0);
-RetMin(Cont2);
+Operando();
+do { LATBbits.LATB3 = 0; } while(0);
+Cont2=0;
 }
 else{
 

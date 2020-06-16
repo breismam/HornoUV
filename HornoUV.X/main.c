@@ -40,13 +40,18 @@
     OF FEES, IF ANY, THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS 
     SOFTWARE.
 */
-
+//:::::::::::::::::::::::: [Advertencias apagadas] :::::::::::::::::::::::::::://
 #pragma warning disable 520
+
+//:::::::::::::::::::::::::::::: [Librerías] :::::::::::::::::::::::::::::::::://
 #include "mcc_generated_files/mcc.h"
 #include "Retardos.h"
 #include "SelectorTiempo.h"
 
+//:::::::::::::::::::::::::::::: [Cabeceras] :::::::::::::::::::::::::::::::::://
 void TiempoProgramado(void);
+void Operando(void);
+
 /*
                          Main application
  */
@@ -78,8 +83,9 @@ void main(void)
             TiempoProgramado();
             if (Cont2!=0 && Inicio_GetValue()==0) {
                 OptoAcoplador_SetHigh();
-                LedOperando_SetHigh();
-                RetMin(Cont2);
+                Operando(); //Parpadeo de led
+                OptoAcoplador_SetLow();
+                Cont2=0;
             }
             else{
                 

@@ -3388,6 +3388,9 @@ Version 3.2 HI-TECH Software Intermediate Code
 "84
 [v _Cont `i ~T0 @X0 1 e ]
 [; ;SelectorTiempo.h: 84: int Cont;
+"85
+[v _a `i ~T0 @X0 1 e ]
+[; ;SelectorTiempo.h: 85: int a;
 "33 mcc_generated_files/ext_int.c
 [v _INT_InterruptHandler `*F2785 ~T0 @X0 1 e ]
 [; ;ext_int.c: 33: void (*INT_InterruptHandler)(void);
@@ -3439,8 +3442,8 @@ Version 3.2 HI-TECH Software Intermediate Code
 {
 [; ;ext_int.c: 53: void INT_SetInterruptHandler(void (* InterruptHandler)(void)){
 [e :U _INT_SetInterruptHandler ]
-[v F2870 `(v ~T0 @X0 0 tf ]
-[v _InterruptHandler `*F2870 ~T0 @X0 1 r1 ]
+[v F2871 `(v ~T0 @X0 0 tf ]
+[v _InterruptHandler `*F2871 ~T0 @X0 1 r1 ]
 [f ]
 [; ;ext_int.c: 54: INT_InterruptHandler = InterruptHandler;
 "54

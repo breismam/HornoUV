@@ -5387,6 +5387,7 @@ int RetmicroSeg(int a);
 # 83 "mcc_generated_files/../SelectorTiempo.h"
 int Cont2;
 int Cont;
+int a;
 
 # 33 "mcc_generated_files/ext_int.c"
 void (*INT_InterruptHandler)(void);
