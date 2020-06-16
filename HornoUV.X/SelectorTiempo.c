@@ -19,10 +19,20 @@
 #include "mcc_generated_files/pin_manager.h"
 #include "SelectorTiempo.h"
 
+//Tiempo en Cont2 para prototipo 1
+/*
+ * int tiempo1=100;
+ * int min5=5;
+ * int min10=10;
+ * int min15=15;
+*/
+
+//Tiempos de cont para prototipo 2
 int tiempo1=100;
-int min5=5;
-int min10=10;
-int min15=15;
+int min5=150;
+int min10=300;
+int min15=450;
+
 
 void TiempoProgramado(void) {
     
