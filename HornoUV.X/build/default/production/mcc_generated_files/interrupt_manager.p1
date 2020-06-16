@@ -14,6 +14,8 @@ Version 3.2 HI-TECH Software Intermediate Code
 [v _INTCONbits `VS25 ~T0 @X0 0 e@11 ]
 "273 mcc_generated_files/ext_int.h
 [v _INT_ISR `(v ~T0 @X0 0 ef ]
+"264 mcc_generated_files/pin_manager.h
+[v _PIN_MANAGER_IOC `(v ~T0 @X0 0 ef ]
 [; ;xc.h: 18: extern const char __xc8_OPTIM_SPEED;
 [; ;xc.h: 20: extern double __fpnormalize(double);
 [; ;xc8debug.h: 14: extern void __builtin_software_breakpoint(void);
@@ -3408,9 +3410,34 @@ Version 3.2 HI-TECH Software Intermediate Code
 [e ( _INT_ISR ..  ]
 "58
 }
-[e :U 379 ]
 [; ;interrupt_manager.c: 58: }
-[; ;interrupt_manager.c: 59: }
+[e $U 380  ]
 "59
+[e :U 379 ]
+[; ;interrupt_manager.c: 59: else if(INTCONbits.IOCIE == 1 && INTCONbits.IOCIF == 1)
+[e $ ! && == -> . . _INTCONbits 0 3 `i -> 1 `i == -> . . _INTCONbits 0 0 `i -> 1 `i 381  ]
+[; ;interrupt_manager.c: 60: {
+"60
+{
+[; ;interrupt_manager.c: 61: PIN_MANAGER_IOC();
+"61
+[e ( _PIN_MANAGER_IOC ..  ]
+"62
+}
+[; ;interrupt_manager.c: 62: }
+[e $U 382  ]
+"63
+[e :U 381 ]
+[; ;interrupt_manager.c: 63: else
+[; ;interrupt_manager.c: 64: {
+"64
+{
+"66
+}
+[e :U 382 ]
+[e :U 380 ]
+[; ;interrupt_manager.c: 66: }
+[; ;interrupt_manager.c: 67: }
+"67
 [e :UE 378 ]
 }

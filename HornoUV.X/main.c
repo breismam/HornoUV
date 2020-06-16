@@ -59,10 +59,10 @@ void main(void)
     // Use the following macros to:
 
     // Enable the Global Interrupts
-    //INTERRUPT_GlobalInterruptEnable();
+    INTERRUPT_GlobalInterruptEnable();
 
     // Enable the Peripheral Interrupts
-    //INTERRUPT_PeripheralInterruptEnable();
+    INTERRUPT_PeripheralInterruptEnable();
 
     // Disable the Global Interrupts
     //INTERRUPT_GlobalInterruptDisable();
@@ -73,15 +73,18 @@ void main(void)
     while (1)
     {
         // Add your application code
-        if(TesteoPuerta_GetValue()==1 || SensorApertura_GetValue()==1){
+        if(TesteoPuerta_GetValue()==1 && SensorApertura_GetValue()==1){
             //Seleccionamos tiempos
             TiempoProgramado();
-            if (Cont2!=0) {
-                
+            if (Cont2!=0 && Inicio_GetValue()==0) {
+                OptoAcoplador_SetHigh();
+                LedOperando_SetHigh();
+                RetMin(Cont2);
             }
             else{
                 
             }
+            RetmilSeg(100);
         }
     }
 }

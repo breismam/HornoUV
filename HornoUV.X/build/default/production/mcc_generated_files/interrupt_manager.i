@@ -5528,5 +5528,13 @@ if(INTCONbits.INTE == 1 && INTCONbits.INTF == 1)
 {
 INT_ISR();
 }
+else if(INTCONbits.IOCIE == 1 && INTCONbits.IOCIF == 1)
+{
+PIN_MANAGER_IOC();
+}
+else
+{
+
+}
 }
 

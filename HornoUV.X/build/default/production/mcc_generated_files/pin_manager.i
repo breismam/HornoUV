@@ -5327,6 +5327,8 @@ OPTION_REGbits.nWPUEN = 0;
 APFCON = 0x00;
 
 # 101
+INTCONbits.IOCIE = 1;
+
 }
 
 void PIN_MANAGER_IOC(void)
