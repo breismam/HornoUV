@@ -1,0 +1,75 @@
+/*
+ * File:    SelectorTiempo.c
+ * Author:  Breismam Alfonso Rueda Díaz
+ * Cliente: Guillermo Sandoval
+ * Descripción: Esta librería o que hace es a través 
+ * de un pulsador ir generando una precarga a una variable
+ * para así posteriormente al ser llamada la función de esta 
+ * librería, la variable sea cargada en la función de retardo 
+ * la cual lo que hará es mantener encendido el optoacoplador 
+ *
+ * Created on May 5, 2020, 6:18 PM
+ */
+//:::::::::::::::::::::::: [Advertencias apagadas] :::::::::::::::::::::::::::://
+
+
+//:::::::::::::::::::::::::::::: [Librerías] :::::::::::::::::::::::::::::::::://
+#include <xc.h>
+#include "Retardos.h"
+#include "mcc_generated_files/pin_manager.h"
+#include "SelectorTiempo.h"
+
+int tiempo1=100;
+int min5=5;
+int min10=10;
+int min15=15;
+
+void TiempoProgramado(void) {
+    
+    if(SelTiempo_GetValue()==0){
+        Cont=Cont+1;
+    }
+        switch (Cont){
+            case 1://Pondremos cálculo de retardo para 5 minutos
+                Cont2=min5;
+                Cont=1;
+                LedMin5_SetHigh();
+                LedMin10_SetLow();
+                LedMin15_SetLow();
+                printf("5 minutos\n\r");
+                RetmilSeg(tiempo1);
+            break;
+            case 2://Pondremos cálculo de retardo para 10 minutos
+                Cont2=min10;
+                Cont=2;
+                LedMin5_SetLow();
+                LedMin10_SetHigh();
+                LedMin15_SetLow();
+                printf("10 minutos\n\r");
+                RetmilSeg(tiempo1);
+            break;
+            case 3://Pondremos cálculo de retardo para 10 minutos
+                Cont2=min15;
+                Cont=3;
+                LedMin5_SetLow();
+                LedMin10_SetLow();
+                LedMin15_SetHigh();
+                printf("15 minutos\n\r");
+                RetmilSeg(tiempo1);
+            break;
+            case 4://Nos devolvemos a 5 minutos
+                Cont=1;
+                LedMin10_SetLow();
+                LedMin15_SetLow();
+                LedMin5_SetHigh();
+                RetmilSeg(tiempo1);
+            break;
+            default://Reseteamos contador
+                LedMin5_SetLow();
+                LedMin10_SetLow();
+                LedMin15_SetLow();
+                printf("No hay tiempos programados\n\r");
+                RetmilSeg(10);
+            break;       
+        }
+}
