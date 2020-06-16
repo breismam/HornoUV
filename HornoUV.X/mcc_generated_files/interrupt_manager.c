@@ -56,6 +56,14 @@ void __interrupt() INTERRUPT_InterruptManager (void)
     {
         INT_ISR();
     }
+    else if(INTCONbits.IOCIE == 1 && INTCONbits.IOCIF == 1)
+    {
+        PIN_MANAGER_IOC();
+    }
+    else
+    {
+        //Unhandled Interrupt
+    }
 }
 /**
  End of File
