@@ -8,6 +8,7 @@
  * librería, la variable sea cargada en la función de retardo 
  * la cual lo que hará es mantener encendido el optoacoplador 
  *
+ * El buzzer prende con LOW.
  * Created on May 5, 2020, 6:18 PM
  */
 //:::::::::::::::::::::::: [Advertencias apagadas] :::::::::::::::::::::::::::://
@@ -77,6 +78,7 @@ void TiempoProgramado(void) {
                 LedMin5_SetLow();
                 LedMin10_SetLow();
                 LedMin15_SetLow();
+                Buzzer_SetHigh();
                 printf("No hay tiempos programados\n\r");
                 RetmilSeg(10);
             break;       
@@ -86,9 +88,30 @@ void TiempoProgramado(void) {
 void Operando(void){
     for(a=0; a < Cont2 ; a++){
         LedOperando_SetHigh();
-        RetSeg(1);
+        Buzzer_SetHigh();
+        RetmilSeg(500);
+        LedOperando_SetHigh();
+        Buzzer_SetLow();
+        RetmilSeg(500);
         LedOperando_SetLow();
-        RetSeg(1);
+        Buzzer_SetHigh();
+        RetmilSeg(500);
+        LedOperando_SetHigh();
+        Buzzer_SetLow();
+        RetmilSeg(500);
     }
 }
 
+void Rutina_inicio (void){
+    LedMin5_SetHigh();
+    RetmilSeg(200);
+    LedMin10_SetHigh();
+    RetmilSeg(200);
+    LedMin15_SetHigh();
+    RetmilSeg(200);
+    LedMin15_SetLow();
+    RetmilSeg(200);
+    LedMin10_SetLow();
+    RetmilSeg(200);
+    LedMin5_SetLow();
+}

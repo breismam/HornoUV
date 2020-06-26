@@ -5292,10 +5292,10 @@ extern __bank0 unsigned char __resetbits;
 extern __bank0 __bit __powerdown;
 extern __bank0 __bit __timeout;
 
-# 252 "mcc_generated_files/pin_manager.h"
+# 263 "mcc_generated_files/pin_manager.h"
 void PIN_MANAGER_Initialize (void);
 
-# 264
+# 275
 void PIN_MANAGER_IOC(void);
 
 # 13 "C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\c90\stdint.h"
@@ -5538,6 +5538,7 @@ int a;
 # 52 "main.c"
 void TiempoProgramado(void);
 void Operando(void);
+void Rutina_inicio(void);
 
 # 58
 void main(void)
@@ -5551,11 +5552,14 @@ SYSTEM_Initialize();
 
 (INTCONbits.PEIE = 1);
 
-# 78
-while (1)
-{
+# 77
+do { LATCbits.LATC5 = 1; } while(0);
+RetSeg(1);
+Rutina_inicio();
 
-if(PORTBbits.RB5==1 && PORTBbits.RB0==1){
+while (1){
+
+
 
 TiempoProgramado();
 if (Cont2!=0 && PORTBbits.RB2==0) {
@@ -5565,10 +5569,10 @@ do { LATBbits.LATB3 = 0; } while(0);
 Cont2=0;
 }
 else{
+do { LATCbits.LATC5 = 1; } while(0);
+}
+RetmilSeg(150);
 
-}
-RetmilSeg(100);
-}
 }
 }
 

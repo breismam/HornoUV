@@ -12,7 +12,7 @@ Version 3.2 HI-TECH Software Intermediate Code
 "55
 [p x CPD=OFF ]
 "56
-[p x BOREN=ON ]
+[p x BOREN=OFF ]
 "57
 [p x CLKOUTEN=OFF ]
 "58
@@ -26,8 +26,8 @@ Version 3.2 HI-TECH Software Intermediate Code
 "64
 [p x PLLEN=OFF ]
 "65
-[p x STVREN=ON ]
+[p x STVREN=OFF ]
 "66
-[p x BORV=LO ]
+[p x BORV=HI ]
 "67
 [p x LVP=OFF ]

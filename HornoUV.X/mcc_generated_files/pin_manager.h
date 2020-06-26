@@ -167,6 +167,17 @@
 #define TesteoPuerta_SetAnalogMode()      do { ANSELBbits.ANSB5 = 1; } while(0)
 #define TesteoPuerta_SetDigitalMode()     do { ANSELBbits.ANSB5 = 0; } while(0)
 
+// get/set Buzzer aliases
+#define Buzzer_TRIS                 TRISCbits.TRISC5
+#define Buzzer_LAT                  LATCbits.LATC5
+#define Buzzer_PORT                 PORTCbits.RC5
+#define Buzzer_SetHigh()            do { LATCbits.LATC5 = 1; } while(0)
+#define Buzzer_SetLow()             do { LATCbits.LATC5 = 0; } while(0)
+#define Buzzer_Toggle()             do { LATCbits.LATC5 = ~LATCbits.LATC5; } while(0)
+#define Buzzer_GetValue()           PORTCbits.RC5
+#define Buzzer_SetDigitalInput()    do { TRISCbits.TRISC5 = 1; } while(0)
+#define Buzzer_SetDigitalOutput()   do { TRISCbits.TRISC5 = 0; } while(0)
+
 // get/set RC6 procedures
 #define RC6_SetHigh()            do { LATCbits.LATC6 = 1; } while(0)
 #define RC6_SetLow()             do { LATCbits.LATC6 = 0; } while(0)

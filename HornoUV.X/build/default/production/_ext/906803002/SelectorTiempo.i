@@ -5357,10 +5357,10 @@ int RetSeg(int a);
 int RetmilSeg(int a);
 int RetmicroSeg(int a);
 
-# 252 "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/mcc_generated_files/pin_manager.h"
+# 263 "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/mcc_generated_files/pin_manager.h"
 void PIN_MANAGER_Initialize (void);
 
-# 264
+# 275
 void PIN_MANAGER_IOC(void);
 
 # 83 "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.h"
@@ -5368,7 +5368,7 @@ int Cont2;
 int Cont;
 int a;
 
-# 31 "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c"
+# 32 "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c"
 int tiempo1=100;
 int min5=150;
 int min10=300;
@@ -5418,6 +5418,7 @@ default:
 do { LATDbits.LATD4 = 0; } while(0);
 do { LATDbits.LATD5 = 0; } while(0);
 do { LATDbits.LATD6 = 0; } while(0);
+do { LATCbits.LATC5 = 1; } while(0);
 printf("No hay tiempos programados\n\r");
 RetmilSeg(10);
 break;
@@ -5427,9 +5428,30 @@ break;
 void Operando(void){
 for(a=0; a < Cont2 ; a++){
 do { LATDbits.LATD7 = 1; } while(0);
-RetSeg(1);
+do { LATCbits.LATC5 = 1; } while(0);
+RetmilSeg(500);
+do { LATDbits.LATD7 = 1; } while(0);
+do { LATCbits.LATC5 = 0; } while(0);
+RetmilSeg(500);
 do { LATDbits.LATD7 = 0; } while(0);
-RetSeg(1);
+do { LATCbits.LATC5 = 1; } while(0);
+RetmilSeg(500);
+do { LATDbits.LATD7 = 1; } while(0);
+do { LATCbits.LATC5 = 0; } while(0);
+RetmilSeg(500);
 }
 }
 
+void Rutina_inicio (void){
+do { LATDbits.LATD4 = 1; } while(0);
+RetmilSeg(200);
+do { LATDbits.LATD5 = 1; } while(0);
+RetmilSeg(200);
+do { LATDbits.LATD6 = 1; } while(0);
+RetmilSeg(200);
+do { LATDbits.LATD6 = 0; } while(0);
+RetmilSeg(200);
+do { LATDbits.LATD5 = 0; } while(0);
+RetmilSeg(200);
+do { LATDbits.LATD4 = 0; } while(0);
+}

@@ -44,17 +44,6 @@ Version 3.2 HI-TECH Software Intermediate Code
 [v _OPTION_REGbits `VS85 ~T0 @X0 0 e@149 ]
 "3266
 [v _APFCON `Vuc ~T0 @X0 0 e@285 ]
-"357
-[s S26 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S26 . IOCIF INTF TMR0IF IOCIE INTE TMR0IE PEIE GIE ]
-"367
-[s S27 :2 `uc 1 :1 `uc 1 :2 `uc 1 :1 `uc 1 ]
-[n S27 . . T0IF . T0IE ]
-"356
-[u S25 `S26 1 `S27 1 ]
-[n S25 . . . ]
-"374
-[v _INTCONbits `VS25 ~T0 @X0 0 e@11 ]
 [; ;xc.h: 18: extern const char __xc8_OPTIM_SPEED;
 [; ;xc.h: 20: extern double __fpnormalize(double);
 [; ;xc8debug.h: 14: extern void __builtin_software_breakpoint(void);
@@ -3336,8 +3325,8 @@ Version 3.2 HI-TECH Software Intermediate Code
 [; ;pic.h: 137: extern __bank0 unsigned char __resetbits;
 [; ;pic.h: 138: extern __bank0 __bit __powerdown;
 [; ;pic.h: 139: extern __bank0 __bit __timeout;
-[; ;pin_manager.h: 252: void PIN_MANAGER_Initialize (void);
-[; ;pin_manager.h: 264: void PIN_MANAGER_IOC(void);
+[; ;pin_manager.h: 263: void PIN_MANAGER_Initialize (void);
+[; ;pin_manager.h: 275: void PIN_MANAGER_IOC(void);
 "55 mcc_generated_files/pin_manager.c
 [v _PIN_MANAGER_Initialize `(v ~T0 @X0 1 ef ]
 "56
@@ -3358,9 +3347,9 @@ Version 3.2 HI-TECH Software Intermediate Code
 [; ;pin_manager.c: 63: LATB = 0x00;
 "63
 [e = _LATB -> -> 0 `i `uc ]
-[; ;pin_manager.c: 64: LATC = 0x00;
+[; ;pin_manager.c: 64: LATC = 0x20;
 "64
-[e = _LATC -> -> 0 `i `uc ]
+[e = _LATC -> -> 32 `i `uc ]
 [; ;pin_manager.c: 69: TRISE = 0x0F;
 "69
 [e = _TRISE -> -> 15 `i `uc ]
@@ -3370,52 +3359,49 @@ Version 3.2 HI-TECH Software Intermediate Code
 [; ;pin_manager.c: 71: TRISB = 0xF7;
 "71
 [e = _TRISB -> -> 247 `i `uc ]
-[; ;pin_manager.c: 72: TRISC = 0xBF;
+[; ;pin_manager.c: 72: TRISC = 0x9F;
 "72
-[e = _TRISC -> -> 191 `i `uc ]
+[e = _TRISC -> -> 159 `i `uc ]
 [; ;pin_manager.c: 73: TRISD = 0x0F;
 "73
 [e = _TRISD -> -> 15 `i `uc ]
-[; ;pin_manager.c: 78: ANSELD = 0xFF;
+[; ;pin_manager.c: 78: ANSELD = 0x00;
 "78
-[e = _ANSELD -> -> 255 `i `uc ]
-[; ;pin_manager.c: 79: ANSELB = 0x08;
+[e = _ANSELD -> -> 0 `i `uc ]
+[; ;pin_manager.c: 79: ANSELB = 0x00;
 "79
-[e = _ANSELB -> -> 8 `i `uc ]
-[; ;pin_manager.c: 80: ANSELE = 0x07;
+[e = _ANSELB -> -> 0 `i `uc ]
+[; ;pin_manager.c: 80: ANSELE = 0x00;
 "80
-[e = _ANSELE -> -> 7 `i `uc ]
-[; ;pin_manager.c: 81: ANSELA = 0x3F;
+[e = _ANSELE -> -> 0 `i `uc ]
+[; ;pin_manager.c: 81: ANSELA = 0x00;
 "81
-[e = _ANSELA -> -> 63 `i `uc ]
+[e = _ANSELA -> -> 0 `i `uc ]
 [; ;pin_manager.c: 86: WPUE = 0x08;
 "86
 [e = _WPUE -> -> 8 `i `uc ]
-[; ;pin_manager.c: 87: WPUB = 0xF7;
+[; ;pin_manager.c: 87: WPUB = 0xFF;
 "87
-[e = _WPUB -> -> 247 `i `uc ]
+[e = _WPUB -> -> 255 `i `uc ]
 [; ;pin_manager.c: 88: OPTION_REGbits.nWPUEN = 0;
 "88
 [e = . . _OPTION_REGbits 0 7 -> -> 0 `i `uc ]
 [; ;pin_manager.c: 94: APFCON = 0x00;
 "94
 [e = _APFCON -> -> 0 `i `uc ]
-[; ;pin_manager.c: 101: INTCONbits.IOCIE = 1;
+[; ;pin_manager.c: 101: }
 "101
-[e = . . _INTCONbits 0 3 -> -> 1 `i `uc ]
-[; ;pin_manager.c: 103: }
-"103
 [e :UE 375 ]
 }
-"105
+"103
 [v _PIN_MANAGER_IOC `(v ~T0 @X0 1 ef ]
-"106
+"104
 {
-[; ;pin_manager.c: 105: void PIN_MANAGER_IOC(void)
-[; ;pin_manager.c: 106: {
+[; ;pin_manager.c: 103: void PIN_MANAGER_IOC(void)
+[; ;pin_manager.c: 104: {
 [e :U _PIN_MANAGER_IOC ]
 [f ]
-[; ;pin_manager.c: 107: }
-"107
+[; ;pin_manager.c: 105: }
+"105
 [e :UE 376 ]
 }

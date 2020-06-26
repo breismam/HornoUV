@@ -61,7 +61,7 @@ void PIN_MANAGER_Initialize(void)
     LATD = 0x00;
     LATA = 0x00;
     LATB = 0x00;
-    LATC = 0x00;
+    LATC = 0x20;
 
     /**
     TRISx registers
@@ -69,22 +69,22 @@ void PIN_MANAGER_Initialize(void)
     TRISE = 0x0F;
     TRISA = 0xFF;
     TRISB = 0xF7;
-    TRISC = 0xBF;
+    TRISC = 0x9F;
     TRISD = 0x0F;
 
     /**
     ANSELx registers
     */
-    ANSELD = 0xFF;
-    ANSELB = 0x08;
-    ANSELE = 0x07;
-    ANSELA = 0x3F;
+    ANSELD = 0x00;
+    ANSELB = 0x00;
+    ANSELE = 0x00;
+    ANSELA = 0x00;
 
     /**
     WPUx registers
     */
     WPUE = 0x08;
-    WPUB = 0xF7;
+    WPUB = 0xFF;
     OPTION_REGbits.nWPUEN = 0;
 
 
@@ -97,8 +97,6 @@ void PIN_MANAGER_Initialize(void)
 
 
    
-    // Enable IOCI interrupt 
-    INTCONbits.IOCIE = 1; 
     
 }
   

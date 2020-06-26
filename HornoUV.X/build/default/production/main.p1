@@ -13,7 +13,21 @@ Version 3.2 HI-TECH Software Intermediate Code
 [n S25 . . . ]
 "374
 [v _INTCONbits `VS25 ~T0 @X0 0 e@11 ]
-"497
+"2481
+[s S118 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S118 . LATC0 LATC1 LATC2 LATC3 LATC4 LATC5 LATC6 LATC7 ]
+"2480
+[u S117 `S118 1 ]
+[n S117 . . ]
+"2492
+[v _LATCbits `VS117 ~T0 @X0 0 e@270 ]
+"90 Retardos.h
+[v _RetSeg `(i ~T0 @X0 0 ef1`i ]
+"54 main.c
+[v _Rutina_inicio `(v ~T0 @X0 0 ef ]
+"52
+[v _TiempoProgramado `(v ~T0 @X0 0 ef ]
+"497 C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\pic16f1937.h
 [s S31 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
 [n S31 . RB0 RB1 RB2 RB3 RB4 RB5 RB6 RB7 ]
 "496
@@ -21,9 +35,7 @@ Version 3.2 HI-TECH Software Intermediate Code
 [n S30 . . ]
 "508
 [v _PORTBbits `VS30 ~T0 @X0 0 e@13 ]
-"52 main.c
-[v _TiempoProgramado `(v ~T0 @X0 0 ef ]
-"2419 C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\pic16f1937.h
+"2419
 [s S116 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
 [n S116 . LATB0 LATB1 LATB2 LATB3 LATB4 LATB5 LATB6 LATB7 ]
 "2418
@@ -3318,8 +3330,8 @@ Version 3.2 HI-TECH Software Intermediate Code
 [; ;pic.h: 137: extern __bank0 unsigned char __resetbits;
 [; ;pic.h: 138: extern __bank0 __bit __powerdown;
 [; ;pic.h: 139: extern __bank0 __bit __timeout;
-[; ;pin_manager.h: 252: void PIN_MANAGER_Initialize (void);
-[; ;pin_manager.h: 264: void PIN_MANAGER_IOC(void);
+[; ;pin_manager.h: 263: void PIN_MANAGER_Initialize (void);
+[; ;pin_manager.h: 275: void PIN_MANAGER_IOC(void);
 [; ;stdint.h: 13: typedef signed char int8_t;
 [; ;stdint.h: 20: typedef signed int int16_t;
 [; ;stdint.h: 28: typedef __int24 int24_t;
@@ -3426,6 +3438,7 @@ Version 3.2 HI-TECH Software Intermediate Code
 [; ;SelectorTiempo.h: 85: int a;
 [; ;main.c: 52: void TiempoProgramado(void);
 [; ;main.c: 53: void Operando(void);
+[; ;main.c: 54: void Rutina_inicio(void);
 [v $root$_main `(v ~T0 @X0 0 e ]
 "58 main.c
 [v _main `(v ~T0 @X0 1 ef ]
@@ -3444,70 +3457,80 @@ Version 3.2 HI-TECH Software Intermediate Code
 [; ;main.c: 70: (INTCONbits.PEIE = 1);
 "70
 [e = . . _INTCONbits 0 6 -> -> 1 `i `uc ]
-[; ;main.c: 78: while (1)
-"78
+[; ;main.c: 77: do { LATCbits.LATC5 = 1; } while(0);
+"77
+[e :U 381 ]
+{
+[e = . . _LATCbits 0 5 -> -> 1 `i `uc ]
+}
 [e :U 380 ]
-[; ;main.c: 79: {
+[; ;main.c: 78: RetSeg(1);
+"78
+[e ( _RetSeg (1 -> 1 `i ]
+[; ;main.c: 79: Rutina_inicio();
 "79
-{
-[; ;main.c: 81: if(PORTBbits.RB5==1 && PORTBbits.RB0==1){
+[e ( _Rutina_inicio ..  ]
+[; ;main.c: 81: while (1){
 "81
-[e $ ! && == -> . . _PORTBbits 0 5 `i -> 1 `i == -> . . _PORTBbits 0 0 `i -> 1 `i 382  ]
+[e :U 383 ]
 {
-[; ;main.c: 83: TiempoProgramado();
-"83
-[e ( _TiempoProgramado ..  ]
-[; ;main.c: 84: if (Cont2!=0 && PORTBbits.RB2==0) {
-"84
-[e $ ! && != _Cont2 -> 0 `i == -> . . _PORTBbits 0 2 `i -> 0 `i 383  ]
-{
-[; ;main.c: 85: do { LATBbits.LATB3 = 1; } while(0);
+[; ;main.c: 85: TiempoProgramado();
 "85
-[e :U 386 ]
+[e ( _TiempoProgramado ..  ]
+[; ;main.c: 86: if (Cont2!=0 && PORTBbits.RB2==0) {
+"86
+[e $ ! && != _Cont2 -> 0 `i == -> . . _PORTBbits 0 2 `i -> 0 `i 385  ]
+{
+[; ;main.c: 87: do { LATBbits.LATB3 = 1; } while(0);
+"87
+[e :U 388 ]
 {
 [e = . . _LATBbits 0 3 -> -> 1 `i `uc ]
 }
-[e :U 385 ]
-[; ;main.c: 86: Operando();
-"86
+[e :U 387 ]
+[; ;main.c: 88: Operando();
+"88
 [e ( _Operando ..  ]
-[; ;main.c: 87: do { LATBbits.LATB3 = 0; } while(0);
-"87
-[e :U 389 ]
+[; ;main.c: 89: do { LATBbits.LATB3 = 0; } while(0);
+"89
+[e :U 391 ]
 {
 [e = . . _LATBbits 0 3 -> -> 0 `i `uc ]
 }
-[e :U 388 ]
-[; ;main.c: 88: Cont2=0;
-"88
-[e = _Cont2 -> 0 `i ]
-"89
-}
-[; ;main.c: 89: }
-[e $U 390  ]
-"90
-[e :U 383 ]
-[; ;main.c: 90: else{
-{
-"92
-}
 [e :U 390 ]
-[; ;main.c: 92: }
-[; ;main.c: 93: RetmilSeg(100);
+[; ;main.c: 90: Cont2=0;
+"90
+[e = _Cont2 -> 0 `i ]
+"91
+}
+[; ;main.c: 91: }
+[e $U 392  ]
+"92
+[e :U 385 ]
+[; ;main.c: 92: else{
+{
+[; ;main.c: 93: do { LATCbits.LATC5 = 1; } while(0);
 "93
-[e ( _RetmilSeg (1 -> 100 `i ]
+[e :U 395 ]
+{
+[e = . . _LATCbits 0 5 -> -> 1 `i `uc ]
+}
+[e :U 394 ]
 "94
 }
-[e :U 382 ]
-"95
-}
-[e :U 379 ]
-"78
-[e $U 380  ]
-[e :U 381 ]
+[e :U 392 ]
 [; ;main.c: 94: }
-[; ;main.c: 95: }
-[; ;main.c: 96: }
-"96
+[; ;main.c: 95: RetmilSeg(150);
+"95
+[e ( _RetmilSeg (1 -> 150 `i ]
+"97
+}
+[e :U 382 ]
+"81
+[e $U 383  ]
+[e :U 384 ]
+[; ;main.c: 97: }
+[; ;main.c: 98: }
+"98
 [e :UE 378 ]
 }

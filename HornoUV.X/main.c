@@ -51,7 +51,7 @@
 //:::::::::::::::::::::::::::::: [Cabeceras] :::::::::::::::::::::::::::::::::://
 void TiempoProgramado(void);
 void Operando(void);
-
+void Rutina_inicio(void);
 /*
                          Main application
  */
@@ -66,7 +66,7 @@ void main(void)
     // Enable the Global Interrupts
     INTERRUPT_GlobalInterruptEnable();
 
-    // Enable the Peripheral Interrupts
+    // Enable the Peripheral Interru pts
     INTERRUPT_PeripheralInterruptEnable();
 
     // Disable the Global Interrupts
@@ -74,11 +74,13 @@ void main(void)
 
     // Disable the Peripheral Interrupts
     //INTERRUPT_PeripheralInterruptDisable();
-
-    while (1)
-    {
+    Buzzer_SetHigh();
+    RetSeg(1);
+    Rutina_inicio();
+    
+    while (1){
         // Add your application code
-        if(TesteoPuerta_GetValue()==1 && SensorApertura_GetValue()==1){
+        //if(TesteoPuerta_GetValue()==1 && SensorApertura_GetValue()==1){
             //Seleccionamos tiempos
             TiempoProgramado();
             if (Cont2!=0 && Inicio_GetValue()==0) {
@@ -88,10 +90,10 @@ void main(void)
                 Cont2=0;
             }
             else{
-                
+                Buzzer_SetHigh();
             }
-            RetmilSeg(100);
-        }
+            RetmilSeg(150);
+        //}
     }
 }
 /**

@@ -22,8 +22,14 @@ Version 3.2 HI-TECH Software Intermediate Code
 [v _printf `(i ~T0 @X0 0 ev`*Cuc ]
 "91 D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.h
 [v _RetmilSeg `(i ~T0 @X0 0 ef1`i ]
-"90
-[v _RetSeg `(i ~T0 @X0 0 ef1`i ]
+"2481 C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\pic16f1937.h
+[s S118 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S118 . LATC0 LATC1 LATC2 LATC3 LATC4 LATC5 LATC6 LATC7 ]
+"2480
+[u S117 `S118 1 ]
+[n S117 . . ]
+"2492
+[v _LATCbits `VS117 ~T0 @X0 0 e@270 ]
 [; ;xc.h: 18: extern const char __xc8_OPTIM_SPEED;
 [; ;xc.h: 20: extern double __fpnormalize(double);
 [; ;xc8debug.h: 14: extern void __builtin_software_breakpoint(void);
@@ -3339,8 +3345,8 @@ Version 3.2 HI-TECH Software Intermediate Code
 [; ;Retardos.h: 90: int RetSeg(int a);
 [; ;Retardos.h: 91: int RetmilSeg(int a);
 [; ;Retardos.h: 92: int RetmicroSeg(int a);
-[; ;pin_manager.h: 252: void PIN_MANAGER_Initialize (void);
-[; ;pin_manager.h: 264: void PIN_MANAGER_IOC(void);
+[; ;pin_manager.h: 263: void PIN_MANAGER_Initialize (void);
+[; ;pin_manager.h: 275: void PIN_MANAGER_IOC(void);
 "83 D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.h
 [v _Cont2 `i ~T0 @X0 1 e ]
 [; ;SelectorTiempo.h: 83: int Cont2;
@@ -3350,297 +3356,419 @@ Version 3.2 HI-TECH Software Intermediate Code
 "85
 [v _a `i ~T0 @X0 1 e ]
 [; ;SelectorTiempo.h: 85: int a;
-"31 D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
+"32 D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
 [v _tiempo1 `i ~T0 @X0 1 e ]
 [i _tiempo1
 -> 100 `i
 ]
-[; ;SelectorTiempo.c: 31: int tiempo1=100;
-"32
+[; ;SelectorTiempo.c: 32: int tiempo1=100;
+"33
 [v _min5 `i ~T0 @X0 1 e ]
 [i _min5
 -> 150 `i
 ]
-[; ;SelectorTiempo.c: 32: int min5=150;
-"33
+[; ;SelectorTiempo.c: 33: int min5=150;
+"34
 [v _min10 `i ~T0 @X0 1 e ]
 [i _min10
 -> 300 `i
 ]
-[; ;SelectorTiempo.c: 33: int min10=300;
-"34
+[; ;SelectorTiempo.c: 34: int min10=300;
+"35
 [v _min15 `i ~T0 @X0 1 e ]
 [i _min15
 -> 450 `i
 ]
-[; ;SelectorTiempo.c: 34: int min15=450;
-"37
+[; ;SelectorTiempo.c: 35: int min15=450;
+"38
 [v _TiempoProgramado `(v ~T0 @X0 1 ef ]
 {
-[; ;SelectorTiempo.c: 37: void TiempoProgramado(void) {
+[; ;SelectorTiempo.c: 38: void TiempoProgramado(void) {
 [e :U _TiempoProgramado ]
 [f ]
-[; ;SelectorTiempo.c: 38: if(PORTBbits.RB1==0){
-"38
+[; ;SelectorTiempo.c: 39: if(PORTBbits.RB1==0){
+"39
 [e $ ! == -> . . _PORTBbits 0 1 `i -> 0 `i 377  ]
 {
-[; ;SelectorTiempo.c: 39: Cont=Cont+1;
-"39
-[e = _Cont + _Cont -> 1 `i ]
+[; ;SelectorTiempo.c: 40: Cont=Cont+1;
 "40
+[e = _Cont + _Cont -> 1 `i ]
+"41
 }
 [e :U 377 ]
-[; ;SelectorTiempo.c: 40: }
-[; ;SelectorTiempo.c: 41: switch (Cont){
-"41
+[; ;SelectorTiempo.c: 41: }
+[; ;SelectorTiempo.c: 42: switch (Cont){
+"42
 [e $U 379  ]
 {
-[; ;SelectorTiempo.c: 42: case 1:
-"42
-[e :U 380 ]
-[; ;SelectorTiempo.c: 43: Cont2=min5;
+[; ;SelectorTiempo.c: 43: case 1:
 "43
-[e = _Cont2 _min5 ]
-[; ;SelectorTiempo.c: 44: Cont=1;
+[e :U 380 ]
+[; ;SelectorTiempo.c: 44: Cont2=min5;
 "44
-[e = _Cont -> 1 `i ]
-[; ;SelectorTiempo.c: 45: do { LATDbits.LATD4 = 1; } while(0);
+[e = _Cont2 _min5 ]
+[; ;SelectorTiempo.c: 45: Cont=1;
 "45
+[e = _Cont -> 1 `i ]
+[; ;SelectorTiempo.c: 46: do { LATDbits.LATD4 = 1; } while(0);
+"46
 [e :U 383 ]
 {
 [e = . . _LATDbits 0 4 -> -> 1 `i `uc ]
 }
 [e :U 382 ]
-[; ;SelectorTiempo.c: 46: do { LATDbits.LATD5 = 0; } while(0);
-"46
+[; ;SelectorTiempo.c: 47: do { LATDbits.LATD5 = 0; } while(0);
+"47
 [e :U 386 ]
 {
 [e = . . _LATDbits 0 5 -> -> 0 `i `uc ]
 }
 [e :U 385 ]
-[; ;SelectorTiempo.c: 47: do { LATDbits.LATD6 = 0; } while(0);
-"47
+[; ;SelectorTiempo.c: 48: do { LATDbits.LATD6 = 0; } while(0);
+"48
 [e :U 389 ]
 {
 [e = . . _LATDbits 0 6 -> -> 0 `i `uc ]
 }
 [e :U 388 ]
-[; ;SelectorTiempo.c: 48: printf("5 minutos\n\r");
-"48
-[e ( _printf :s 1C ]
-[; ;SelectorTiempo.c: 49: RetmilSeg(tiempo1);
+[; ;SelectorTiempo.c: 49: printf("5 minutos\n\r");
 "49
-[e ( _RetmilSeg (1 _tiempo1 ]
-[; ;SelectorTiempo.c: 50: break;
+[e ( _printf :s 1C ]
+[; ;SelectorTiempo.c: 50: RetmilSeg(tiempo1);
 "50
-[e $U 378  ]
-[; ;SelectorTiempo.c: 51: case 2:
+[e ( _RetmilSeg (1 _tiempo1 ]
+[; ;SelectorTiempo.c: 51: break;
 "51
-[e :U 390 ]
-[; ;SelectorTiempo.c: 52: Cont2=min10;
+[e $U 378  ]
+[; ;SelectorTiempo.c: 52: case 2:
 "52
-[e = _Cont2 _min10 ]
-[; ;SelectorTiempo.c: 53: Cont=2;
+[e :U 390 ]
+[; ;SelectorTiempo.c: 53: Cont2=min10;
 "53
-[e = _Cont -> 2 `i ]
-[; ;SelectorTiempo.c: 54: do { LATDbits.LATD4 = 0; } while(0);
+[e = _Cont2 _min10 ]
+[; ;SelectorTiempo.c: 54: Cont=2;
 "54
+[e = _Cont -> 2 `i ]
+[; ;SelectorTiempo.c: 55: do { LATDbits.LATD4 = 0; } while(0);
+"55
 [e :U 393 ]
 {
 [e = . . _LATDbits 0 4 -> -> 0 `i `uc ]
 }
 [e :U 392 ]
-[; ;SelectorTiempo.c: 55: do { LATDbits.LATD5 = 1; } while(0);
-"55
+[; ;SelectorTiempo.c: 56: do { LATDbits.LATD5 = 1; } while(0);
+"56
 [e :U 396 ]
 {
 [e = . . _LATDbits 0 5 -> -> 1 `i `uc ]
 }
 [e :U 395 ]
-[; ;SelectorTiempo.c: 56: do { LATDbits.LATD6 = 0; } while(0);
-"56
+[; ;SelectorTiempo.c: 57: do { LATDbits.LATD6 = 0; } while(0);
+"57
 [e :U 399 ]
 {
 [e = . . _LATDbits 0 6 -> -> 0 `i `uc ]
 }
 [e :U 398 ]
-[; ;SelectorTiempo.c: 57: printf("10 minutos\n\r");
-"57
-[e ( _printf :s 2C ]
-[; ;SelectorTiempo.c: 58: RetmilSeg(tiempo1);
+[; ;SelectorTiempo.c: 58: printf("10 minutos\n\r");
 "58
-[e ( _RetmilSeg (1 _tiempo1 ]
-[; ;SelectorTiempo.c: 59: break;
+[e ( _printf :s 2C ]
+[; ;SelectorTiempo.c: 59: RetmilSeg(tiempo1);
 "59
-[e $U 378  ]
-[; ;SelectorTiempo.c: 60: case 3:
+[e ( _RetmilSeg (1 _tiempo1 ]
+[; ;SelectorTiempo.c: 60: break;
 "60
-[e :U 400 ]
-[; ;SelectorTiempo.c: 61: Cont2=min15;
+[e $U 378  ]
+[; ;SelectorTiempo.c: 61: case 3:
 "61
-[e = _Cont2 _min15 ]
-[; ;SelectorTiempo.c: 62: Cont=3;
+[e :U 400 ]
+[; ;SelectorTiempo.c: 62: Cont2=min15;
 "62
-[e = _Cont -> 3 `i ]
-[; ;SelectorTiempo.c: 63: do { LATDbits.LATD4 = 0; } while(0);
+[e = _Cont2 _min15 ]
+[; ;SelectorTiempo.c: 63: Cont=3;
 "63
+[e = _Cont -> 3 `i ]
+[; ;SelectorTiempo.c: 64: do { LATDbits.LATD4 = 0; } while(0);
+"64
 [e :U 403 ]
 {
 [e = . . _LATDbits 0 4 -> -> 0 `i `uc ]
 }
 [e :U 402 ]
-[; ;SelectorTiempo.c: 64: do { LATDbits.LATD5 = 0; } while(0);
-"64
+[; ;SelectorTiempo.c: 65: do { LATDbits.LATD5 = 0; } while(0);
+"65
 [e :U 406 ]
 {
 [e = . . _LATDbits 0 5 -> -> 0 `i `uc ]
 }
 [e :U 405 ]
-[; ;SelectorTiempo.c: 65: do { LATDbits.LATD6 = 1; } while(0);
-"65
+[; ;SelectorTiempo.c: 66: do { LATDbits.LATD6 = 1; } while(0);
+"66
 [e :U 409 ]
 {
 [e = . . _LATDbits 0 6 -> -> 1 `i `uc ]
 }
 [e :U 408 ]
-[; ;SelectorTiempo.c: 66: printf("15 minutos\n\r");
-"66
-[e ( _printf :s 3C ]
-[; ;SelectorTiempo.c: 67: RetmilSeg(tiempo1);
+[; ;SelectorTiempo.c: 67: printf("15 minutos\n\r");
 "67
-[e ( _RetmilSeg (1 _tiempo1 ]
-[; ;SelectorTiempo.c: 68: break;
+[e ( _printf :s 3C ]
+[; ;SelectorTiempo.c: 68: RetmilSeg(tiempo1);
 "68
-[e $U 378  ]
-[; ;SelectorTiempo.c: 69: case 4:
+[e ( _RetmilSeg (1 _tiempo1 ]
+[; ;SelectorTiempo.c: 69: break;
 "69
-[e :U 410 ]
-[; ;SelectorTiempo.c: 70: Cont=1;
+[e $U 378  ]
+[; ;SelectorTiempo.c: 70: case 4:
 "70
-[e = _Cont -> 1 `i ]
-[; ;SelectorTiempo.c: 71: do { LATDbits.LATD5 = 0; } while(0);
+[e :U 410 ]
+[; ;SelectorTiempo.c: 71: Cont=1;
 "71
+[e = _Cont -> 1 `i ]
+[; ;SelectorTiempo.c: 72: do { LATDbits.LATD5 = 0; } while(0);
+"72
 [e :U 413 ]
 {
 [e = . . _LATDbits 0 5 -> -> 0 `i `uc ]
 }
 [e :U 412 ]
-[; ;SelectorTiempo.c: 72: do { LATDbits.LATD6 = 0; } while(0);
-"72
+[; ;SelectorTiempo.c: 73: do { LATDbits.LATD6 = 0; } while(0);
+"73
 [e :U 416 ]
 {
 [e = . . _LATDbits 0 6 -> -> 0 `i `uc ]
 }
 [e :U 415 ]
-[; ;SelectorTiempo.c: 73: do { LATDbits.LATD4 = 1; } while(0);
-"73
+[; ;SelectorTiempo.c: 74: do { LATDbits.LATD4 = 1; } while(0);
+"74
 [e :U 419 ]
 {
 [e = . . _LATDbits 0 4 -> -> 1 `i `uc ]
 }
 [e :U 418 ]
-[; ;SelectorTiempo.c: 74: RetmilSeg(tiempo1);
-"74
-[e ( _RetmilSeg (1 _tiempo1 ]
-[; ;SelectorTiempo.c: 75: break;
+[; ;SelectorTiempo.c: 75: RetmilSeg(tiempo1);
 "75
-[e $U 378  ]
-[; ;SelectorTiempo.c: 76: default:
+[e ( _RetmilSeg (1 _tiempo1 ]
+[; ;SelectorTiempo.c: 76: break;
 "76
-[e :U 420 ]
-[; ;SelectorTiempo.c: 77: do { LATDbits.LATD4 = 0; } while(0);
+[e $U 378  ]
+[; ;SelectorTiempo.c: 77: default:
 "77
+[e :U 420 ]
+[; ;SelectorTiempo.c: 78: do { LATDbits.LATD4 = 0; } while(0);
+"78
 [e :U 423 ]
 {
 [e = . . _LATDbits 0 4 -> -> 0 `i `uc ]
 }
 [e :U 422 ]
-[; ;SelectorTiempo.c: 78: do { LATDbits.LATD5 = 0; } while(0);
-"78
+[; ;SelectorTiempo.c: 79: do { LATDbits.LATD5 = 0; } while(0);
+"79
 [e :U 426 ]
 {
 [e = . . _LATDbits 0 5 -> -> 0 `i `uc ]
 }
 [e :U 425 ]
-[; ;SelectorTiempo.c: 79: do { LATDbits.LATD6 = 0; } while(0);
-"79
+[; ;SelectorTiempo.c: 80: do { LATDbits.LATD6 = 0; } while(0);
+"80
 [e :U 429 ]
 {
 [e = . . _LATDbits 0 6 -> -> 0 `i `uc ]
 }
 [e :U 428 ]
-[; ;SelectorTiempo.c: 80: printf("No hay tiempos programados\n\r");
-"80
-[e ( _printf :s 4C ]
-[; ;SelectorTiempo.c: 81: RetmilSeg(10);
+[; ;SelectorTiempo.c: 81: do { LATCbits.LATC5 = 1; } while(0);
 "81
-[e ( _RetmilSeg (1 -> 10 `i ]
-[; ;SelectorTiempo.c: 82: break;
-"82
-[e $U 378  ]
-"83
+[e :U 432 ]
+{
+[e = . . _LATCbits 0 5 -> -> 1 `i `uc ]
 }
-[; ;SelectorTiempo.c: 83: }
+[e :U 431 ]
+[; ;SelectorTiempo.c: 82: printf("No hay tiempos programados\n\r");
+"82
+[e ( _printf :s 4C ]
+[; ;SelectorTiempo.c: 83: RetmilSeg(10);
+"83
+[e ( _RetmilSeg (1 -> 10 `i ]
+[; ;SelectorTiempo.c: 84: break;
+"84
 [e $U 378  ]
-"41
+"85
+}
+[; ;SelectorTiempo.c: 85: }
+[e $U 378  ]
+"42
 [e :U 379 ]
 [e [\ _Cont , $ -> 1 `i 380
  , $ -> 2 `i 390
  , $ -> 3 `i 400
  , $ -> 4 `i 410
  420 ]
-"83
+"85
 [e :U 378 ]
-[; ;SelectorTiempo.c: 84: }
-"84
+[; ;SelectorTiempo.c: 86: }
+"86
 [e :UE 376 ]
 }
-"86
+"88
 [v _Operando `(v ~T0 @X0 1 ef ]
 {
-[; ;SelectorTiempo.c: 86: void Operando(void){
+[; ;SelectorTiempo.c: 88: void Operando(void){
 [e :U _Operando ]
 [f ]
-[; ;SelectorTiempo.c: 87: for(a=0; a < Cont2 ; a++){
-"87
+[; ;SelectorTiempo.c: 89: for(a=0; a < Cont2 ; a++){
+"89
 {
 [e = _a -> 0 `i ]
-[e $U 434  ]
-[e :U 431 ]
+[e $U 437  ]
+[e :U 434 ]
 {
-[; ;SelectorTiempo.c: 88: do { LATDbits.LATD7 = 1; } while(0);
-"88
-[e :U 437 ]
-{
-[e = . . _LATDbits 0 7 -> -> 1 `i `uc ]
-}
-[e :U 436 ]
-[; ;SelectorTiempo.c: 89: RetSeg(1);
-"89
-[e ( _RetSeg (1 -> 1 `i ]
-[; ;SelectorTiempo.c: 90: do { LATDbits.LATD7 = 0; } while(0);
+[; ;SelectorTiempo.c: 90: do { LATDbits.LATD7 = 1; } while(0);
 "90
 [e :U 440 ]
 {
-[e = . . _LATDbits 0 7 -> -> 0 `i `uc ]
+[e = . . _LATDbits 0 7 -> -> 1 `i `uc ]
 }
 [e :U 439 ]
-[; ;SelectorTiempo.c: 91: RetSeg(1);
+[; ;SelectorTiempo.c: 91: do { LATCbits.LATC5 = 1; } while(0);
 "91
-[e ( _RetSeg (1 -> 1 `i ]
-"92
+[e :U 443 ]
+{
+[e = . . _LATCbits 0 5 -> -> 1 `i `uc ]
 }
-"87
-[e ++ _a -> 1 `i ]
-[e :U 434 ]
-[e $ < _a _Cont2 431  ]
-[e :U 432 ]
+[e :U 442 ]
+[; ;SelectorTiempo.c: 92: RetmilSeg(500);
 "92
-}
-[; ;SelectorTiempo.c: 92: }
-[; ;SelectorTiempo.c: 93: }
+[e ( _RetmilSeg (1 -> 500 `i ]
+[; ;SelectorTiempo.c: 93: do { LATDbits.LATD7 = 1; } while(0);
 "93
-[e :UE 430 ]
+[e :U 446 ]
+{
+[e = . . _LATDbits 0 7 -> -> 1 `i `uc ]
+}
+[e :U 445 ]
+[; ;SelectorTiempo.c: 94: do { LATCbits.LATC5 = 0; } while(0);
+"94
+[e :U 449 ]
+{
+[e = . . _LATCbits 0 5 -> -> 0 `i `uc ]
+}
+[e :U 448 ]
+[; ;SelectorTiempo.c: 95: RetmilSeg(500);
+"95
+[e ( _RetmilSeg (1 -> 500 `i ]
+[; ;SelectorTiempo.c: 96: do { LATDbits.LATD7 = 0; } while(0);
+"96
+[e :U 452 ]
+{
+[e = . . _LATDbits 0 7 -> -> 0 `i `uc ]
+}
+[e :U 451 ]
+[; ;SelectorTiempo.c: 97: do { LATCbits.LATC5 = 1; } while(0);
+"97
+[e :U 455 ]
+{
+[e = . . _LATCbits 0 5 -> -> 1 `i `uc ]
+}
+[e :U 454 ]
+[; ;SelectorTiempo.c: 98: RetmilSeg(500);
+"98
+[e ( _RetmilSeg (1 -> 500 `i ]
+[; ;SelectorTiempo.c: 99: do { LATDbits.LATD7 = 1; } while(0);
+"99
+[e :U 458 ]
+{
+[e = . . _LATDbits 0 7 -> -> 1 `i `uc ]
+}
+[e :U 457 ]
+[; ;SelectorTiempo.c: 100: do { LATCbits.LATC5 = 0; } while(0);
+"100
+[e :U 461 ]
+{
+[e = . . _LATCbits 0 5 -> -> 0 `i `uc ]
+}
+[e :U 460 ]
+[; ;SelectorTiempo.c: 101: RetmilSeg(500);
+"101
+[e ( _RetmilSeg (1 -> 500 `i ]
+"102
+}
+"89
+[e ++ _a -> 1 `i ]
+[e :U 437 ]
+[e $ < _a _Cont2 434  ]
+[e :U 435 ]
+"102
+}
+[; ;SelectorTiempo.c: 102: }
+[; ;SelectorTiempo.c: 103: }
+"103
+[e :UE 433 ]
+}
+"105
+[v _Rutina_inicio `(v ~T0 @X0 1 ef ]
+{
+[; ;SelectorTiempo.c: 105: void Rutina_inicio (void){
+[e :U _Rutina_inicio ]
+[f ]
+[; ;SelectorTiempo.c: 106: do { LATDbits.LATD4 = 1; } while(0);
+"106
+[e :U 465 ]
+{
+[e = . . _LATDbits 0 4 -> -> 1 `i `uc ]
+}
+[e :U 464 ]
+[; ;SelectorTiempo.c: 107: RetmilSeg(200);
+"107
+[e ( _RetmilSeg (1 -> 200 `i ]
+[; ;SelectorTiempo.c: 108: do { LATDbits.LATD5 = 1; } while(0);
+"108
+[e :U 468 ]
+{
+[e = . . _LATDbits 0 5 -> -> 1 `i `uc ]
+}
+[e :U 467 ]
+[; ;SelectorTiempo.c: 109: RetmilSeg(200);
+"109
+[e ( _RetmilSeg (1 -> 200 `i ]
+[; ;SelectorTiempo.c: 110: do { LATDbits.LATD6 = 1; } while(0);
+"110
+[e :U 471 ]
+{
+[e = . . _LATDbits 0 6 -> -> 1 `i `uc ]
+}
+[e :U 470 ]
+[; ;SelectorTiempo.c: 111: RetmilSeg(200);
+"111
+[e ( _RetmilSeg (1 -> 200 `i ]
+[; ;SelectorTiempo.c: 112: do { LATDbits.LATD6 = 0; } while(0);
+"112
+[e :U 474 ]
+{
+[e = . . _LATDbits 0 6 -> -> 0 `i `uc ]
+}
+[e :U 473 ]
+[; ;SelectorTiempo.c: 113: RetmilSeg(200);
+"113
+[e ( _RetmilSeg (1 -> 200 `i ]
+[; ;SelectorTiempo.c: 114: do { LATDbits.LATD5 = 0; } while(0);
+"114
+[e :U 477 ]
+{
+[e = . . _LATDbits 0 5 -> -> 0 `i `uc ]
+}
+[e :U 476 ]
+[; ;SelectorTiempo.c: 115: RetmilSeg(200);
+"115
+[e ( _RetmilSeg (1 -> 200 `i ]
+[; ;SelectorTiempo.c: 116: do { LATDbits.LATD4 = 0; } while(0);
+"116
+[e :U 480 ]
+{
+[e = . . _LATDbits 0 4 -> -> 0 `i `uc ]
+}
+[e :U 479 ]
+[; ;SelectorTiempo.c: 117: }
+"117
+[e :UE 462 ]
 }
 [p f _printf 8388608 ]
 [a 3C 49 53 32 109 105 110 117 116 111 115 10 13 0 ]

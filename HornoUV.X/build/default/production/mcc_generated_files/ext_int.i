@@ -5309,10 +5309,10 @@ extern void (*INT_InterruptHandler)(void);
 # 368
 void INT_DefaultInterruptHandler(void);
 
-# 252 "mcc_generated_files/pin_manager.h"
+# 263 "mcc_generated_files/pin_manager.h"
 void PIN_MANAGER_Initialize (void);
 
-# 264
+# 275
 void PIN_MANAGER_IOC(void);
 
 # 4 "C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\__size_t.h"
