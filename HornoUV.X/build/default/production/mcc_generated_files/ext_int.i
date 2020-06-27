@@ -5388,9 +5388,11 @@ int RetmicroSeg(int a);
 int Cont2;
 int Cont;
 int a;
+int b;
 
 # 33 "mcc_generated_files/ext_int.c"
 void (*INT_InterruptHandler)(void);
+void Puerta_abierta(void);
 
 void INT_ISR(void)
 {
@@ -5417,6 +5419,9 @@ INT_InterruptHandler = InterruptHandler;
 void INT_DefaultInterruptHandler(void){
 
 
+do { LATBbits.LATB3 = 0; } while(0);
+do { LATDbits.LATD7 = 0; } while(0);
+Puerta_abierta();
 while(1){
 printf("\n\r");
 printf("Puerta del horno UV abierta.\n\r");
@@ -5425,8 +5430,6 @@ printf("\n\r");
 do { LATDbits.LATD4 = 0; } while(0);
 do { LATDbits.LATD5 = 0; } while(0);
 do { LATDbits.LATD6 = 0; } while(0);
-do { LATBbits.LATB3 = 0; } while(0);
-do { LATDbits.LATD7 = 0; } while(0);
 Cont2=0;
 var=0;
 if(PORTBbits.RB2==0 || PORTBbits.RB1==0 ){

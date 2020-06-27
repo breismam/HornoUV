@@ -5534,45 +5534,52 @@ int RetmicroSeg(int a);
 int Cont2;
 int Cont;
 int a;
+int b;
 
 # 52 "main.c"
 void TiempoProgramado(void);
 void Operando(void);
 void Rutina_inicio(void);
+void Finalizando(void);
 
-# 58
+# 60
 void main(void)
 {
 
 SYSTEM_Initialize();
 
-# 67
+# 69
 (INTCONbits.GIE = 1);
 
 
 (INTCONbits.PEIE = 1);
 
-# 77
+# 79
 do { LATCbits.LATC5 = 1; } while(0);
 RetSeg(1);
 Rutina_inicio();
 
 while (1){
 
-
+if(PORTBbits.RB5==1 && PORTBbits.RB0==1){
 
 TiempoProgramado();
-if (Cont2!=0 && PORTBbits.RB2==0) {
+RetmilSeg(10);
+if (PORTBbits.RB2==0 && Cont2!=0) {
+do { LATCbits.LATC5 = 0; } while(0);
+RetmilSeg(100);
+do { LATCbits.LATC5 = 1; } while(0);
 do { LATBbits.LATB3 = 1; } while(0);
 Operando();
 do { LATBbits.LATB3 = 0; } while(0);
+Finalizando();
 Cont2=0;
 }
 else{
 do { LATCbits.LATC5 = 1; } while(0);
 }
 RetmilSeg(150);
-
+}
 }
 }
 

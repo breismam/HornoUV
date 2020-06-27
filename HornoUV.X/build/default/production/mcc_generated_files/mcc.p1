@@ -3426,9 +3426,9 @@ Version 3.2 HI-TECH Software Intermediate Code
 [; ;mcc.c: 61: {
 [e :U _OSCILLATOR_Initialize ]
 [f ]
-[; ;mcc.c: 63: OSCCON = 0x6A;
+[; ;mcc.c: 63: OSCCON = 0xEA;
 "63
-[e = _OSCCON -> -> 106 `i `uc ]
+[e = _OSCCON -> -> 234 `i `uc ]
 [; ;mcc.c: 65: OSCTUNE = 0x00;
 "65
 [e = _OSCTUNE -> -> 0 `i `uc ]

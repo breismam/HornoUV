@@ -52,6 +52,8 @@
 void TiempoProgramado(void);
 void Operando(void);
 void Rutina_inicio(void);
+void Finalizando(void);
+
 /*
                          Main application
  */
@@ -80,20 +82,25 @@ void main(void)
     
     while (1){
         // Add your application code
-        //if(TesteoPuerta_GetValue()==1 && SensorApertura_GetValue()==1){
+        if(TesteoPuerta_GetValue()==1 && SensorApertura_GetValue()==1){
             //Seleccionamos tiempos
             TiempoProgramado();
-            if (Cont2!=0 && Inicio_GetValue()==0) {
+            RetmilSeg(10);
+            if (Inicio_GetValue()==0 && Cont2!=0) {
+                Buzzer_SetLow();
+                RetmilSeg(100);
+                Buzzer_SetHigh();
                 OptoAcoplador_SetHigh();
                 Operando(); //Parpadeo de led
                 OptoAcoplador_SetLow();
+                Finalizando();
                 Cont2=0;
             }
             else{
                 Buzzer_SetHigh();
             }
             RetmilSeg(150);
-        //}
+        }
     }
 }
 /**

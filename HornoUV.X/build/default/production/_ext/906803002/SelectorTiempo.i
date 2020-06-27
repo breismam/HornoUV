@@ -5367,17 +5367,152 @@ void PIN_MANAGER_IOC(void);
 int Cont2;
 int Cont;
 int a;
+int b;
 
-# 32 "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c"
+# 15 "C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\c90\stdbool.h"
+typedef unsigned char bool;
+
+# 13 "C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\c90\stdint.h"
+typedef signed char int8_t;
+
+# 20
+typedef signed int int16_t;
+
+# 28
+typedef __int24 int24_t;
+
+# 36
+typedef signed long int int32_t;
+
+# 52
+typedef unsigned char uint8_t;
+
+# 58
+typedef unsigned int uint16_t;
+
+# 65
+typedef __uint24 uint24_t;
+
+# 72
+typedef unsigned long int uint32_t;
+
+# 88
+typedef signed char int_least8_t;
+
+# 96
+typedef signed int int_least16_t;
+
+# 109
+typedef __int24 int_least24_t;
+
+# 118
+typedef signed long int int_least32_t;
+
+# 136
+typedef unsigned char uint_least8_t;
+
+# 143
+typedef unsigned int uint_least16_t;
+
+# 154
+typedef __uint24 uint_least24_t;
+
+# 162
+typedef unsigned long int uint_least32_t;
+
+# 181
+typedef signed char int_fast8_t;
+
+# 188
+typedef signed int int_fast16_t;
+
+# 200
+typedef __int24 int_fast24_t;
+
+# 208
+typedef signed long int int_fast32_t;
+
+# 224
+typedef unsigned char uint_fast8_t;
+
+# 230
+typedef unsigned int uint_fast16_t;
+
+# 240
+typedef __uint24 uint_fast24_t;
+
+# 247
+typedef unsigned long int uint_fast32_t;
+
+# 268
+typedef int32_t intmax_t;
+
+# 282
+typedef uint32_t uintmax_t;
+
+# 289
+typedef int16_t intptr_t;
+
+
+
+
+typedef uint16_t uintptr_t;
+
+# 76 "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/mcc_generated_files/eusart.h"
+typedef union {
+struct {
+unsigned perr : 1;
+unsigned ferr : 1;
+unsigned oerr : 1;
+unsigned reserved : 5;
+};
+uint8_t status;
+}eusart_status_t;
+
+# 111
+void EUSART_Initialize(void);
+
+# 159
+bool EUSART_is_tx_ready(void);
+
+# 207
+bool EUSART_is_rx_ready(void);
+
+# 254
+bool EUSART_is_tx_done(void);
+
+# 302
+eusart_status_t EUSART_get_last_status(void);
+
+# 322
+uint8_t EUSART_Read(void);
+
+# 342
+void EUSART_Write(uint8_t txData);
+
+# 362
+void EUSART_SetFramingErrorHandler(void (* interruptHandler)(void));
+
+# 380
+void EUSART_SetOverrunErrorHandler(void (* interruptHandler)(void));
+
+# 398
+void EUSART_SetErrorHandler(void (* interruptHandler)(void));
+
+# 33 "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c"
 int tiempo1=100;
 int min5=150;
 int min10=300;
 int min15=450;
-
+int Min2 = 60;
 
 void TiempoProgramado(void) {
 if(PORTBbits.RB1==0){
 Cont=Cont+1;
+do { LATCbits.LATC5 = 0; } while(0);
+RetmilSeg(100);
+do { LATCbits.LATC5 = 1; } while(0);
+RetmilSeg(100);
 }
 switch (Cont){
 case 1:
@@ -5425,20 +5560,65 @@ break;
 }
 }
 
+void Finalizando (void){
+for(b = 0; b < Min2; b++){
+do { LATCbits.LATC5 = 1; } while(0);
+RetmilSeg(800);
+do { LATCbits.LATC5 = 0; } while(0);
+RetmilSeg(200);
+__nop();
+
+do { LATCbits.LATC5 = 1; } while(0);
+RetmilSeg(800);
+do { LATCbits.LATC5 = 0; } while(0);
+RetmilSeg(200);
+__nop();
+}
+}
+
+void Puerta_abierta(void){
+do { LATCbits.LATC5 = 1; } while(0);
+RetmilSeg(200);
+do { LATCbits.LATC5 = 0; } while(0);
+RetmilSeg(100);
+__nop();
+
+do { LATCbits.LATC5 = 1; } while(0);
+RetmilSeg(200);
+do { LATCbits.LATC5 = 0; } while(0);
+RetmilSeg(100);
+__nop();
+
+do { LATCbits.LATC5 = 1; } while(0);
+RetmilSeg(200);
+do { LATCbits.LATC5 = 0; } while(0);
+RetmilSeg(100);
+__nop();
+
+do { LATCbits.LATC5 = 1; } while(0);
+RetmilSeg(200);
+do { LATCbits.LATC5 = 0; } while(0);
+RetmilSeg(100);
+__nop();
+
+do { LATCbits.LATC5 = 1; } while(0);
+RetmilSeg(200);
+do { LATCbits.LATC5 = 0; } while(0);
+RetmilSeg(100);
+__nop();
+
+do { LATCbits.LATC5 = 1; } while(0);
+RetmilSeg(200);
+do { LATCbits.LATC5 = 0; } while(0);
+RetmilSeg(100);
+__nop();
+}
 void Operando(void){
 for(a=0; a < Cont2 ; a++){
 do { LATDbits.LATD7 = 1; } while(0);
-do { LATCbits.LATC5 = 1; } while(0);
-RetmilSeg(500);
-do { LATDbits.LATD7 = 1; } while(0);
-do { LATCbits.LATC5 = 0; } while(0);
-RetmilSeg(500);
+RetSeg(1);
 do { LATDbits.LATD7 = 0; } while(0);
-do { LATCbits.LATC5 = 1; } while(0);
-RetmilSeg(500);
-do { LATDbits.LATD7 = 1; } while(0);
-do { LATCbits.LATC5 = 0; } while(0);
-RetmilSeg(500);
+RetSeg(1);
 }
 }
 

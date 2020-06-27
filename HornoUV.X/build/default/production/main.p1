@@ -25,8 +25,6 @@ Version 3.2 HI-TECH Software Intermediate Code
 [v _RetSeg `(i ~T0 @X0 0 ef1`i ]
 "54 main.c
 [v _Rutina_inicio `(v ~T0 @X0 0 ef ]
-"52
-[v _TiempoProgramado `(v ~T0 @X0 0 ef ]
 "497 C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\pic16f1937.h
 [s S31 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
 [n S31 . RB0 RB1 RB2 RB3 RB4 RB5 RB6 RB7 ]
@@ -35,7 +33,11 @@ Version 3.2 HI-TECH Software Intermediate Code
 [n S30 . . ]
 "508
 [v _PORTBbits `VS30 ~T0 @X0 0 e@13 ]
-"2419
+"52 main.c
+[v _TiempoProgramado `(v ~T0 @X0 0 ef ]
+"91 Retardos.h
+[v _RetmilSeg `(i ~T0 @X0 0 ef1`i ]
+"2419 C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\pic16f1937.h
 [s S116 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
 [n S116 . LATB0 LATB1 LATB2 LATB3 LATB4 LATB5 LATB6 LATB7 ]
 "2418
@@ -45,8 +47,8 @@ Version 3.2 HI-TECH Software Intermediate Code
 [v _LATBbits `VS115 ~T0 @X0 0 e@269 ]
 "53 main.c
 [v _Operando `(v ~T0 @X0 0 ef ]
-"91 Retardos.h
-[v _RetmilSeg `(i ~T0 @X0 0 ef1`i ]
+"55
+[v _Finalizando `(v ~T0 @X0 0 ef ]
 "44 main.c
 [p n 520 ]
 [; ;xc.h: 18: extern const char __xc8_OPTIM_SPEED;
@@ -3436,101 +3438,136 @@ Version 3.2 HI-TECH Software Intermediate Code
 "85
 [v _a `i ~T0 @X0 1 e ]
 [; ;SelectorTiempo.h: 85: int a;
+"86
+[v _b `i ~T0 @X0 1 e ]
+[; ;SelectorTiempo.h: 86: int b;
 [; ;main.c: 52: void TiempoProgramado(void);
 [; ;main.c: 53: void Operando(void);
 [; ;main.c: 54: void Rutina_inicio(void);
+[; ;main.c: 55: void Finalizando(void);
 [v $root$_main `(v ~T0 @X0 0 e ]
-"58 main.c
+"60 main.c
 [v _main `(v ~T0 @X0 1 ef ]
-"59
+"61
 {
-[; ;main.c: 58: void main(void)
-[; ;main.c: 59: {
+[; ;main.c: 60: void main(void)
+[; ;main.c: 61: {
 [e :U _main ]
 [f ]
-[; ;main.c: 61: SYSTEM_Initialize();
-"61
+[; ;main.c: 63: SYSTEM_Initialize();
+"63
 [e ( _SYSTEM_Initialize ..  ]
-[; ;main.c: 67: (INTCONbits.GIE = 1);
-"67
+[; ;main.c: 69: (INTCONbits.GIE = 1);
+"69
 [e = . . _INTCONbits 0 7 -> -> 1 `i `uc ]
-[; ;main.c: 70: (INTCONbits.PEIE = 1);
-"70
+[; ;main.c: 72: (INTCONbits.PEIE = 1);
+"72
 [e = . . _INTCONbits 0 6 -> -> 1 `i `uc ]
-[; ;main.c: 77: do { LATCbits.LATC5 = 1; } while(0);
-"77
+[; ;main.c: 79: do { LATCbits.LATC5 = 1; } while(0);
+"79
 [e :U 381 ]
 {
 [e = . . _LATCbits 0 5 -> -> 1 `i `uc ]
 }
 [e :U 380 ]
-[; ;main.c: 78: RetSeg(1);
-"78
+[; ;main.c: 80: RetSeg(1);
+"80
 [e ( _RetSeg (1 -> 1 `i ]
-[; ;main.c: 79: Rutina_inicio();
-"79
-[e ( _Rutina_inicio ..  ]
-[; ;main.c: 81: while (1){
+[; ;main.c: 81: Rutina_inicio();
 "81
+[e ( _Rutina_inicio ..  ]
+[; ;main.c: 83: while (1){
+"83
 [e :U 383 ]
 {
-[; ;main.c: 85: TiempoProgramado();
+[; ;main.c: 85: if(PORTBbits.RB5==1 && PORTBbits.RB0==1){
 "85
-[e ( _TiempoProgramado ..  ]
-[; ;main.c: 86: if (Cont2!=0 && PORTBbits.RB2==0) {
-"86
-[e $ ! && != _Cont2 -> 0 `i == -> . . _PORTBbits 0 2 `i -> 0 `i 385  ]
+[e $ ! && == -> . . _PORTBbits 0 5 `i -> 1 `i == -> . . _PORTBbits 0 0 `i -> 1 `i 385  ]
 {
-[; ;main.c: 87: do { LATBbits.LATB3 = 1; } while(0);
+[; ;main.c: 87: TiempoProgramado();
 "87
-[e :U 388 ]
-{
-[e = . . _LATBbits 0 3 -> -> 1 `i `uc ]
-}
-[e :U 387 ]
-[; ;main.c: 88: Operando();
+[e ( _TiempoProgramado ..  ]
+[; ;main.c: 88: RetmilSeg(10);
 "88
-[e ( _Operando ..  ]
-[; ;main.c: 89: do { LATBbits.LATB3 = 0; } while(0);
+[e ( _RetmilSeg (1 -> 10 `i ]
+[; ;main.c: 89: if (PORTBbits.RB2==0 && Cont2!=0) {
 "89
-[e :U 391 ]
+[e $ ! && == -> . . _PORTBbits 0 2 `i -> 0 `i != _Cont2 -> 0 `i 386  ]
 {
-[e = . . _LATBbits 0 3 -> -> 0 `i `uc ]
-}
-[e :U 390 ]
-[; ;main.c: 90: Cont2=0;
+[; ;main.c: 90: do { LATCbits.LATC5 = 0; } while(0);
 "90
-[e = _Cont2 -> 0 `i ]
-"91
-}
-[; ;main.c: 91: }
-[e $U 392  ]
-"92
-[e :U 385 ]
-[; ;main.c: 92: else{
+[e :U 389 ]
 {
-[; ;main.c: 93: do { LATCbits.LATC5 = 1; } while(0);
-"93
-[e :U 395 ]
+[e = . . _LATCbits 0 5 -> -> 0 `i `uc ]
+}
+[e :U 388 ]
+[; ;main.c: 91: RetmilSeg(100);
+"91
+[e ( _RetmilSeg (1 -> 100 `i ]
+[; ;main.c: 92: do { LATCbits.LATC5 = 1; } while(0);
+"92
+[e :U 392 ]
 {
 [e = . . _LATCbits 0 5 -> -> 1 `i `uc ]
 }
-[e :U 394 ]
-"94
+[e :U 391 ]
+[; ;main.c: 93: do { LATBbits.LATB3 = 1; } while(0);
+"93
+[e :U 395 ]
+{
+[e = . . _LATBbits 0 3 -> -> 1 `i `uc ]
 }
-[e :U 392 ]
-[; ;main.c: 94: }
-[; ;main.c: 95: RetmilSeg(150);
+[e :U 394 ]
+[; ;main.c: 94: Operando();
+"94
+[e ( _Operando ..  ]
+[; ;main.c: 95: do { LATBbits.LATB3 = 0; } while(0);
 "95
-[e ( _RetmilSeg (1 -> 150 `i ]
+[e :U 398 ]
+{
+[e = . . _LATBbits 0 3 -> -> 0 `i `uc ]
+}
+[e :U 397 ]
+[; ;main.c: 96: Finalizando();
+"96
+[e ( _Finalizando ..  ]
+[; ;main.c: 97: Cont2=0;
 "97
+[e = _Cont2 -> 0 `i ]
+"98
+}
+[; ;main.c: 98: }
+[e $U 399  ]
+"99
+[e :U 386 ]
+[; ;main.c: 99: else{
+{
+[; ;main.c: 100: do { LATCbits.LATC5 = 1; } while(0);
+"100
+[e :U 402 ]
+{
+[e = . . _LATCbits 0 5 -> -> 1 `i `uc ]
+}
+[e :U 401 ]
+"101
+}
+[e :U 399 ]
+[; ;main.c: 101: }
+[; ;main.c: 102: RetmilSeg(150);
+"102
+[e ( _RetmilSeg (1 -> 150 `i ]
+"103
+}
+[e :U 385 ]
+"104
 }
 [e :U 382 ]
-"81
+"83
 [e $U 383  ]
 [e :U 384 ]
-[; ;main.c: 97: }
-[; ;main.c: 98: }
-"98
+[; ;main.c: 103: }
+[; ;main.c: 104: }
+[; ;main.c: 105: }
+"105
 [e :UE 378 ]
 }

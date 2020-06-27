@@ -19,6 +19,7 @@
 #include "Retardos.h"
 #include "mcc_generated_files/pin_manager.h"
 #include "SelectorTiempo.h"
+#include "mcc_generated_files/eusart.h"
 
 //Tiempo en Cont2 para prototipo 1
 /*
@@ -33,11 +34,15 @@ int tiempo1=100;
 int min5=150;
 int min10=300;
 int min15=450;
-
+int Min2 = 60;
 
 void TiempoProgramado(void) {
     if(SelTiempo_GetValue()==0){
         Cont=Cont+1;
+        Buzzer_SetLow();
+        RetmilSeg(100);
+        Buzzer_SetHigh();
+        RetmilSeg(100);
     }
         switch (Cont){
             case 1://Pondremos cálculo de retardo para 5 minutos
@@ -85,20 +90,65 @@ void TiempoProgramado(void) {
         }
 }
 
+void Finalizando (void){
+    for(b = 0; b < Min2; b++){
+        Buzzer_SetHigh();
+        RetmilSeg(800);
+        Buzzer_SetLow();
+        RetmilSeg(200);
+        NOP();
+        
+        Buzzer_SetHigh();
+        RetmilSeg(800);
+        Buzzer_SetLow();
+        RetmilSeg(200);
+        NOP();
+    }
+}
+
+void Puerta_abierta(void){
+        Buzzer_SetHigh();
+        RetmilSeg(200);
+        Buzzer_SetLow();
+        RetmilSeg(100);
+        NOP();
+        
+        Buzzer_SetHigh();
+        RetmilSeg(200);
+        Buzzer_SetLow();
+        RetmilSeg(100);
+        NOP();
+        
+        Buzzer_SetHigh();
+        RetmilSeg(200);
+        Buzzer_SetLow();
+        RetmilSeg(100);
+        NOP();
+        
+        Buzzer_SetHigh();
+        RetmilSeg(200);
+        Buzzer_SetLow();
+        RetmilSeg(100);
+        NOP();
+        
+        Buzzer_SetHigh();
+        RetmilSeg(200);
+        Buzzer_SetLow();
+        RetmilSeg(100);
+        NOP();
+        
+        Buzzer_SetHigh();
+        RetmilSeg(200);
+        Buzzer_SetLow();
+        RetmilSeg(100);
+        NOP();
+}
 void Operando(void){
     for(a=0; a < Cont2 ; a++){
         LedOperando_SetHigh();
-        Buzzer_SetHigh();
-        RetmilSeg(500);
-        LedOperando_SetHigh();
-        Buzzer_SetLow();
-        RetmilSeg(500);
+        RetSeg(1);
         LedOperando_SetLow();
-        Buzzer_SetHigh();
-        RetmilSeg(500);
-        LedOperando_SetHigh();
-        Buzzer_SetLow();
-        RetmilSeg(500);
+        RetSeg(1);
     }
 }
 

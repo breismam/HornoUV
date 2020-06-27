@@ -5534,7 +5534,7 @@ EUSART_Initialize();
 void OSCILLATOR_Initialize(void)
 {
 
-OSCCON = 0x6A;
+OSCCON = 0xEA;
 
 OSCTUNE = 0x00;
 
