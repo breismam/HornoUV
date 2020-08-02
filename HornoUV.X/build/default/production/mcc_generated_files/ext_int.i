@@ -5309,10 +5309,10 @@ extern void (*INT_InterruptHandler)(void);
 # 368
 void INT_DefaultInterruptHandler(void);
 
-# 263 "mcc_generated_files/pin_manager.h"
+# 252 "mcc_generated_files/pin_manager.h"
 void PIN_MANAGER_Initialize (void);
 
-# 275
+# 264
 void PIN_MANAGER_IOC(void);
 
 # 4 "C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\__size_t.h"
@@ -5387,12 +5387,9 @@ int RetmicroSeg(int a);
 # 83 "mcc_generated_files/../SelectorTiempo.h"
 int Cont2;
 int Cont;
-int a;
-int b;
 
 # 33 "mcc_generated_files/ext_int.c"
 void (*INT_InterruptHandler)(void);
-void Puerta_abierta(void);
 
 void INT_ISR(void)
 {
@@ -5419,9 +5416,6 @@ INT_InterruptHandler = InterruptHandler;
 void INT_DefaultInterruptHandler(void){
 
 
-do { LATBbits.LATB3 = 0; } while(0);
-do { LATDbits.LATD7 = 0; } while(0);
-Puerta_abierta();
 while(1){
 printf("\n\r");
 printf("Puerta del horno UV abierta.\n\r");
@@ -5430,6 +5424,8 @@ printf("\n\r");
 do { LATDbits.LATD4 = 0; } while(0);
 do { LATDbits.LATD5 = 0; } while(0);
 do { LATDbits.LATD6 = 0; } while(0);
+do { LATBbits.LATB3 = 0; } while(0);
+do { LATDbits.LATD7 = 0; } while(0);
 Cont2=0;
 var=0;
 if(PORTBbits.RB2==0 || PORTBbits.RB1==0 ){

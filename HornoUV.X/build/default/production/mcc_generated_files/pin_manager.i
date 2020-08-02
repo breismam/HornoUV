@@ -5288,10 +5288,10 @@ extern __bank0 unsigned char __resetbits;
 extern __bank0 __bit __powerdown;
 extern __bank0 __bit __timeout;
 
-# 263 "mcc_generated_files/pin_manager.h"
+# 252 "mcc_generated_files/pin_manager.h"
 void PIN_MANAGER_Initialize (void);
 
-# 275
+# 264
 void PIN_MANAGER_IOC(void);
 
 # 55 "mcc_generated_files/pin_manager.c"
@@ -5303,24 +5303,24 @@ LATE = 0x00;
 LATD = 0x00;
 LATA = 0x00;
 LATB = 0x00;
-LATC = 0x20;
+LATC = 0x00;
 
 # 69
 TRISE = 0x0F;
 TRISA = 0xFF;
 TRISB = 0xF7;
-TRISC = 0x9F;
+TRISC = 0xBF;
 TRISD = 0x0F;
 
 # 78
-ANSELD = 0x00;
-ANSELB = 0x00;
-ANSELE = 0x00;
-ANSELA = 0x00;
+ANSELD = 0xFF;
+ANSELB = 0x08;
+ANSELE = 0x07;
+ANSELA = 0x3F;
 
 # 86
 WPUE = 0x08;
-WPUB = 0xFF;
+WPUB = 0xF7;
 OPTION_REGbits.nWPUEN = 0;
 
 # 94

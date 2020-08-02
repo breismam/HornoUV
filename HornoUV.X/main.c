@@ -40,20 +40,13 @@
     OF FEES, IF ANY, THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS 
     SOFTWARE.
 */
-//:::::::::::::::::::::::: [Advertencias apagadas] :::::::::::::::::::::::::::://
-#pragma warning disable 520
 
-//:::::::::::::::::::::::::::::: [Librerías] :::::::::::::::::::::::::::::::::://
+#pragma warning disable 520
 #include "mcc_generated_files/mcc.h"
 #include "Retardos.h"
 #include "SelectorTiempo.h"
 
-//:::::::::::::::::::::::::::::: [Cabeceras] :::::::::::::::::::::::::::::::::://
 void TiempoProgramado(void);
-void Operando(void);
-void Rutina_inicio(void);
-void Finalizando(void);
-
 /*
                          Main application
  */
@@ -66,40 +59,29 @@ void main(void)
     // Use the following macros to:
 
     // Enable the Global Interrupts
-    INTERRUPT_GlobalInterruptEnable();
+    //INTERRUPT_GlobalInterruptEnable();
 
-    // Enable the Peripheral Interru pts
-    INTERRUPT_PeripheralInterruptEnable();
+    // Enable the Peripheral Interrupts
+    //INTERRUPT_PeripheralInterruptEnable();
 
     // Disable the Global Interrupts
     //INTERRUPT_GlobalInterruptDisable();
 
     // Disable the Peripheral Interrupts
     //INTERRUPT_PeripheralInterruptDisable();
-    Buzzer_SetHigh();
-    RetSeg(1);
-    Rutina_inicio();
-    
-    while (1){
+
+    while (1)
+    {
         // Add your application code
-        if(TesteoPuerta_GetValue()==1 && SensorApertura_GetValue()==1){
+        if(TesteoPuerta_GetValue()==1 || SensorApertura_GetValue()==1){
             //Seleccionamos tiempos
             TiempoProgramado();
-            RetmilSeg(10);
-            if (Inicio_GetValue()==0 && Cont2!=0) {
-                Buzzer_SetLow();
-                RetmilSeg(100);
-                Buzzer_SetHigh();
-                OptoAcoplador_SetHigh();
-                Operando(); //Parpadeo de led
-                OptoAcoplador_SetLow();
-                Finalizando();
-                Cont2=0;
+            if (Cont2!=0) {
+
             }
             else{
-                Buzzer_SetHigh();
+                
             }
-            RetmilSeg(150);
         }
     }
 }

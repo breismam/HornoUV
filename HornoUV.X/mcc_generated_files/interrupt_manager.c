@@ -56,10 +56,6 @@ void __interrupt() INTERRUPT_InterruptManager (void)
     {
         INT_ISR();
     }
-    else
-    {
-        //Unhandled Interrupt
-    }
 }
 /**
  End of File

@@ -82,5 +82,3 @@ extern "C"
 
 int Cont2;
 int Cont;
-int a;
-int b;

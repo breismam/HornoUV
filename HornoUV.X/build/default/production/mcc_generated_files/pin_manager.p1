@@ -3325,8 +3325,8 @@ Version 3.2 HI-TECH Software Intermediate Code
 [; ;pic.h: 137: extern __bank0 unsigned char __resetbits;
 [; ;pic.h: 138: extern __bank0 __bit __powerdown;
 [; ;pic.h: 139: extern __bank0 __bit __timeout;
-[; ;pin_manager.h: 263: void PIN_MANAGER_Initialize (void);
-[; ;pin_manager.h: 275: void PIN_MANAGER_IOC(void);
+[; ;pin_manager.h: 252: void PIN_MANAGER_Initialize (void);
+[; ;pin_manager.h: 264: void PIN_MANAGER_IOC(void);
 "55 mcc_generated_files/pin_manager.c
 [v _PIN_MANAGER_Initialize `(v ~T0 @X0 1 ef ]
 "56
@@ -3347,9 +3347,9 @@ Version 3.2 HI-TECH Software Intermediate Code
 [; ;pin_manager.c: 63: LATB = 0x00;
 "63
 [e = _LATB -> -> 0 `i `uc ]
-[; ;pin_manager.c: 64: LATC = 0x20;
+[; ;pin_manager.c: 64: LATC = 0x00;
 "64
-[e = _LATC -> -> 32 `i `uc ]
+[e = _LATC -> -> 0 `i `uc ]
 [; ;pin_manager.c: 69: TRISE = 0x0F;
 "69
 [e = _TRISE -> -> 15 `i `uc ]
@@ -3359,30 +3359,30 @@ Version 3.2 HI-TECH Software Intermediate Code
 [; ;pin_manager.c: 71: TRISB = 0xF7;
 "71
 [e = _TRISB -> -> 247 `i `uc ]
-[; ;pin_manager.c: 72: TRISC = 0x9F;
+[; ;pin_manager.c: 72: TRISC = 0xBF;
 "72
-[e = _TRISC -> -> 159 `i `uc ]
+[e = _TRISC -> -> 191 `i `uc ]
 [; ;pin_manager.c: 73: TRISD = 0x0F;
 "73
 [e = _TRISD -> -> 15 `i `uc ]
-[; ;pin_manager.c: 78: ANSELD = 0x00;
+[; ;pin_manager.c: 78: ANSELD = 0xFF;
 "78
-[e = _ANSELD -> -> 0 `i `uc ]
-[; ;pin_manager.c: 79: ANSELB = 0x00;
+[e = _ANSELD -> -> 255 `i `uc ]
+[; ;pin_manager.c: 79: ANSELB = 0x08;
 "79
-[e = _ANSELB -> -> 0 `i `uc ]
-[; ;pin_manager.c: 80: ANSELE = 0x00;
+[e = _ANSELB -> -> 8 `i `uc ]
+[; ;pin_manager.c: 80: ANSELE = 0x07;
 "80
-[e = _ANSELE -> -> 0 `i `uc ]
-[; ;pin_manager.c: 81: ANSELA = 0x00;
+[e = _ANSELE -> -> 7 `i `uc ]
+[; ;pin_manager.c: 81: ANSELA = 0x3F;
 "81
-[e = _ANSELA -> -> 0 `i `uc ]
+[e = _ANSELA -> -> 63 `i `uc ]
 [; ;pin_manager.c: 86: WPUE = 0x08;
 "86
 [e = _WPUE -> -> 8 `i `uc ]
-[; ;pin_manager.c: 87: WPUB = 0xFF;
+[; ;pin_manager.c: 87: WPUB = 0xF7;
 "87
-[e = _WPUB -> -> 255 `i `uc ]
+[e = _WPUB -> -> 247 `i `uc ]
 [; ;pin_manager.c: 88: OPTION_REGbits.nWPUEN = 0;
 "88
 [e = . . _OPTION_REGbits 0 7 -> -> 0 `i `uc ]

@@ -31,7 +31,6 @@
 #include "../SelectorTiempo.h"
 
 void (*INT_InterruptHandler)(void);
-void Puerta_abierta(void);
 
 void INT_ISR(void)
 {
@@ -58,26 +57,25 @@ void INT_SetInterruptHandler(void (* InterruptHandler)(void)){
 void INT_DefaultInterruptHandler(void){
     // add your INT interrupt custom code
     // or set custom function using INT_SetInterruptHandler()
-    OptoAcoplador_SetLow();
-    LedOperando_SetLow();
-    Puerta_abierta();
         while(1){
-            printf("\n\r");
-            printf("Puerta del horno UV abierta.\n\r");
-            printf("Proceso detenido.\n\r");
-            printf("\n\r");
-            LedMin5_SetLow();
-            LedMin10_SetLow();
-            LedMin15_SetLow();
-            Cont2=0;
-            var=0;
-            if(Inicio_GetValue()==0 || SelTiempo_GetValue()==0 ){ //Algoritmo para acerca de...
-                printf("Por: Breismam Rueda\n\r");
-                RetSeg(1);
-                printf("Para: Guillermo Sandoval\n\r");
-                RetSeg(1);
-            }
-            RESET(); //Esta instrucción me resetea el microcontrolador internamente
+        printf("\n\r");
+        printf("Puerta del horno UV abierta.\n\r");
+        printf("Proceso detenido.\n\r");
+        printf("\n\r");
+        LedMin5_SetLow();
+        LedMin10_SetLow();
+        LedMin15_SetLow();
+        OptoAcoplador_SetLow();
+        LedOperando_SetLow();
+        Cont2=0;
+        var=0;
+        if(Inicio_GetValue()==0 || SelTiempo_GetValue()==0 ){ //Algoritmo para acerca de...
+            printf("Por: Breismam Rueda\n\r");
+            RetSeg(1);
+            printf("Para: Guillermo Sandoval\n\r");
+            RetSeg(1);
+        }
+        RESET(); //Esta instrucción me resetea el microcontrolador internamente
     }
 }
 

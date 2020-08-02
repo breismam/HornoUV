@@ -59,8 +59,8 @@ void SYSTEM_Initialize(void)
 
 void OSCILLATOR_Initialize(void)
 {
-    // SCS INTOSC; SPLLEN enabled; IRCF 4MHz_HF; 
-    OSCCON = 0xEA;
+    // SCS FOSC; SPLLEN disabled; IRCF 4MHz_HF; 
+    OSCCON = 0x68;
     // TUN 0; 
     OSCTUNE = 0x00;
     // SBOREN disabled; 

@@ -9,7 +9,7 @@
 #pragma config MCLRE = OFF
 #pragma config CP = ON
 #pragma config CPD = OFF
-#pragma config BOREN = OFF
+#pragma config BOREN = ON
 #pragma config CLKOUTEN = OFF
 #pragma config IESO = ON
 #pragma config FCMEN = ON
@@ -18,6 +18,6 @@
 #pragma config WRT = OFF
 #pragma config VCAPEN = OFF
 #pragma config PLLEN = OFF
-#pragma config STVREN = OFF
-#pragma config BORV = HI
+#pragma config STVREN = ON
+#pragma config BORV = LO
 #pragma config LVP = OFF

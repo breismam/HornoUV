@@ -5292,10 +5292,10 @@ extern __bank0 unsigned char __resetbits;
 extern __bank0 __bit __powerdown;
 extern __bank0 __bit __timeout;
 
-# 263 "mcc_generated_files/pin_manager.h"
+# 252 "mcc_generated_files/pin_manager.h"
 void PIN_MANAGER_Initialize (void);
 
-# 275
+# 264
 void PIN_MANAGER_IOC(void);
 
 # 13 "C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\c90\stdint.h"
@@ -5533,52 +5533,29 @@ int RetmicroSeg(int a);
 # 83 "SelectorTiempo.h"
 int Cont2;
 int Cont;
-int a;
-int b;
 
-# 52 "main.c"
+# 49 "main.c"
 void TiempoProgramado(void);
-void Operando(void);
-void Rutina_inicio(void);
-void Finalizando(void);
 
-# 60
+# 53
 void main(void)
 {
 
 SYSTEM_Initialize();
 
-# 69
-(INTCONbits.GIE = 1);
+# 73
+while (1)
+{
 
-
-(INTCONbits.PEIE = 1);
-
-# 79
-do { LATCbits.LATC5 = 1; } while(0);
-RetSeg(1);
-Rutina_inicio();
-
-while (1){
-
-if(PORTBbits.RB5==1 && PORTBbits.RB0==1){
+if(PORTBbits.RB5==1 || PORTBbits.RB0==1){
 
 TiempoProgramado();
-RetmilSeg(10);
-if (PORTBbits.RB2==0 && Cont2!=0) {
-do { LATCbits.LATC5 = 0; } while(0);
-RetmilSeg(100);
-do { LATCbits.LATC5 = 1; } while(0);
-do { LATBbits.LATB3 = 1; } while(0);
-Operando();
-do { LATBbits.LATB3 = 0; } while(0);
-Finalizando();
-Cont2=0;
+if (Cont2!=0) {
+
 }
 else{
-do { LATCbits.LATC5 = 1; } while(0);
+
 }
-RetmilSeg(150);
 }
 }
 }

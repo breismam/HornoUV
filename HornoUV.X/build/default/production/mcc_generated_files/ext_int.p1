@@ -14,15 +14,9 @@ Version 3.2 HI-TECH Software Intermediate Code
 "297 mcc_generated_files/ext_int.h
 [v _INT_CallBack `(v ~T0 @X0 0 ef ]
 [v F2782 `(v ~T0 @X0 0 tf ]
-"2419 C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\pic16f1937.h
-[s S116 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
-[n S116 . LATB0 LATB1 LATB2 LATB3 LATB4 LATB5 LATB6 LATB7 ]
-"2418
-[u S115 `S116 1 ]
-[n S115 . . ]
-"2430
-[v _LATBbits `VS115 ~T0 @X0 0 e@269 ]
-"2543
+"195 C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\c90\stdio.h
+[v _printf `(i ~T0 @X0 0 ev`*Cuc ]
+"2543 C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\pic16f1937.h
 [s S120 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
 [n S120 . LATD0 LATD1 LATD2 LATD3 LATD4 LATD5 LATD6 LATD7 ]
 "2553
@@ -33,11 +27,15 @@ Version 3.2 HI-TECH Software Intermediate Code
 [n S119 . . . ]
 "2557
 [v _LATDbits `VS119 ~T0 @X0 0 e@271 ]
-"34 mcc_generated_files/ext_int.c
-[v _Puerta_abierta `(v ~T0 @X0 0 ef ]
-"195 C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\c90\stdio.h
-[v _printf `(i ~T0 @X0 0 ev`*Cuc ]
-"497 C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\pic16f1937.h
+"2419
+[s S116 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
+[n S116 . LATB0 LATB1 LATB2 LATB3 LATB4 LATB5 LATB6 LATB7 ]
+"2418
+[u S115 `S116 1 ]
+[n S115 . . ]
+"2430
+[v _LATBbits `VS115 ~T0 @X0 0 e@269 ]
+"497
 [s S31 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 :1 `uc 1 ]
 [n S31 . RB0 RB1 RB2 RB3 RB4 RB5 RB6 RB7 ]
 "496
@@ -3348,8 +3346,8 @@ Version 3.2 HI-TECH Software Intermediate Code
 [; ;ext_int.h: 320: void INT_SetInterruptHandler(void (* InterruptHandler)(void));
 [; ;ext_int.h: 344: extern void (*INT_InterruptHandler)(void);
 [; ;ext_int.h: 368: void INT_DefaultInterruptHandler(void);
-[; ;pin_manager.h: 263: void PIN_MANAGER_Initialize (void);
-[; ;pin_manager.h: 275: void PIN_MANAGER_IOC(void);
+[; ;pin_manager.h: 252: void PIN_MANAGER_Initialize (void);
+[; ;pin_manager.h: 264: void PIN_MANAGER_IOC(void);
 [; ;__size_t.h: 4: typedef unsigned size_t;
 [; ;stdarg.h: 7: typedef void * va_list[1];
 [; ;stdarg.h: 10: extern void * __va_start(void);
@@ -3390,196 +3388,186 @@ Version 3.2 HI-TECH Software Intermediate Code
 "84
 [v _Cont `i ~T0 @X0 1 e ]
 [; ;SelectorTiempo.h: 84: int Cont;
-"85
-[v _a `i ~T0 @X0 1 e ]
-[; ;SelectorTiempo.h: 85: int a;
-"86
-[v _b `i ~T0 @X0 1 e ]
-[; ;SelectorTiempo.h: 86: int b;
 "33 mcc_generated_files/ext_int.c
 [v _INT_InterruptHandler `*F2785 ~T0 @X0 1 e ]
 [; ;ext_int.c: 33: void (*INT_InterruptHandler)(void);
-[; ;ext_int.c: 34: void Puerta_abierta(void);
-"36
+"35
 [v _INT_ISR `(v ~T0 @X0 1 ef ]
-"37
+"36
 {
-[; ;ext_int.c: 36: void INT_ISR(void)
-[; ;ext_int.c: 37: {
+[; ;ext_int.c: 35: void INT_ISR(void)
+[; ;ext_int.c: 36: {
 [e :U _INT_ISR ]
 [f ]
-[; ;ext_int.c: 38: (INTCONbits.INTF = 0);
-"38
+[; ;ext_int.c: 37: (INTCONbits.INTF = 0);
+"37
 [e = . . _INTCONbits 0 1 -> -> 0 `i `uc ]
-[; ;ext_int.c: 41: INT_CallBack();
-"41
+[; ;ext_int.c: 40: INT_CallBack();
+"40
 [e ( _INT_CallBack ..  ]
-[; ;ext_int.c: 42: }
-"42
+[; ;ext_int.c: 41: }
+"41
 [e :UE 376 ]
 }
-"45
+"44
 [v _INT_CallBack `(v ~T0 @X0 1 ef ]
-"46
+"45
 {
-[; ;ext_int.c: 45: void INT_CallBack(void)
-[; ;ext_int.c: 46: {
+[; ;ext_int.c: 44: void INT_CallBack(void)
+[; ;ext_int.c: 45: {
 [e :U _INT_CallBack ]
 [f ]
-[; ;ext_int.c: 48: if(INT_InterruptHandler)
-"48
+[; ;ext_int.c: 47: if(INT_InterruptHandler)
+"47
 [e $ ! != _INT_InterruptHandler -> -> 0 `i `*F2785 378  ]
-[; ;ext_int.c: 49: {
-"49
+[; ;ext_int.c: 48: {
+"48
 {
-[; ;ext_int.c: 50: INT_InterruptHandler();
-"50
+[; ;ext_int.c: 49: INT_InterruptHandler();
+"49
 [e ( *U _INT_InterruptHandler ..  ]
-"51
+"50
 }
 [e :U 378 ]
+[; ;ext_int.c: 50: }
 [; ;ext_int.c: 51: }
-[; ;ext_int.c: 52: }
-"52
+"51
 [e :UE 377 ]
 }
-"54
+"53
 [v _INT_SetInterruptHandler `(v ~T0 @X0 1 ef1`*F2782 ]
 {
-[; ;ext_int.c: 54: void INT_SetInterruptHandler(void (* InterruptHandler)(void)){
+[; ;ext_int.c: 53: void INT_SetInterruptHandler(void (* InterruptHandler)(void)){
 [e :U _INT_SetInterruptHandler ]
-[v F2874 `(v ~T0 @X0 0 tf ]
-[v _InterruptHandler `*F2874 ~T0 @X0 1 r1 ]
+[v F2870 `(v ~T0 @X0 0 tf ]
+[v _InterruptHandler `*F2870 ~T0 @X0 1 r1 ]
 [f ]
-[; ;ext_int.c: 55: INT_InterruptHandler = InterruptHandler;
-"55
+[; ;ext_int.c: 54: INT_InterruptHandler = InterruptHandler;
+"54
 [e = _INT_InterruptHandler _InterruptHandler ]
-[; ;ext_int.c: 56: }
-"56
+[; ;ext_int.c: 55: }
+"55
 [e :UE 379 ]
 }
-"58
+"57
 [v _INT_DefaultInterruptHandler `(v ~T0 @X0 1 ef ]
 {
-[; ;ext_int.c: 58: void INT_DefaultInterruptHandler(void){
+[; ;ext_int.c: 57: void INT_DefaultInterruptHandler(void){
 [e :U _INT_DefaultInterruptHandler ]
 [f ]
-[; ;ext_int.c: 61: do { LATBbits.LATB3 = 0; } while(0);
-"61
-[e :U 383 ]
-{
-[e = . . _LATBbits 0 3 -> -> 0 `i `uc ]
-}
+[; ;ext_int.c: 60: while(1){
+"60
 [e :U 382 ]
-[; ;ext_int.c: 62: do { LATDbits.LATD7 = 0; } while(0);
-"62
-[e :U 386 ]
 {
-[e = . . _LATDbits 0 7 -> -> 0 `i `uc ]
-}
-[e :U 385 ]
-[; ;ext_int.c: 63: Puerta_abierta();
-"63
-[e ( _Puerta_abierta ..  ]
-[; ;ext_int.c: 64: while(1){
-"64
-[e :U 388 ]
-{
-[; ;ext_int.c: 65: printf("\n\r");
-"65
+[; ;ext_int.c: 61: printf("\n\r");
+"61
 [e ( _printf :s 1C ]
-[; ;ext_int.c: 66: printf("Puerta del horno UV abierta.\n\r");
-"66
+[; ;ext_int.c: 62: printf("Puerta del horno UV abierta.\n\r");
+"62
 [e ( _printf :s 2C ]
-[; ;ext_int.c: 67: printf("Proceso detenido.\n\r");
-"67
+[; ;ext_int.c: 63: printf("Proceso detenido.\n\r");
+"63
 [e ( _printf :s 3C ]
-[; ;ext_int.c: 68: printf("\n\r");
-"68
+[; ;ext_int.c: 64: printf("\n\r");
+"64
 [e ( _printf :s 4C ]
-[; ;ext_int.c: 69: do { LATDbits.LATD4 = 0; } while(0);
-"69
-[e :U 392 ]
+[; ;ext_int.c: 65: do { LATDbits.LATD4 = 0; } while(0);
+"65
+[e :U 386 ]
 {
 [e = . . _LATDbits 0 4 -> -> 0 `i `uc ]
 }
-[e :U 391 ]
-[; ;ext_int.c: 70: do { LATDbits.LATD5 = 0; } while(0);
-"70
-[e :U 395 ]
+[e :U 385 ]
+[; ;ext_int.c: 66: do { LATDbits.LATD5 = 0; } while(0);
+"66
+[e :U 389 ]
 {
 [e = . . _LATDbits 0 5 -> -> 0 `i `uc ]
 }
-[e :U 394 ]
-[; ;ext_int.c: 71: do { LATDbits.LATD6 = 0; } while(0);
-"71
-[e :U 398 ]
+[e :U 388 ]
+[; ;ext_int.c: 67: do { LATDbits.LATD6 = 0; } while(0);
+"67
+[e :U 392 ]
 {
 [e = . . _LATDbits 0 6 -> -> 0 `i `uc ]
 }
+[e :U 391 ]
+[; ;ext_int.c: 68: do { LATBbits.LATB3 = 0; } while(0);
+"68
+[e :U 395 ]
+{
+[e = . . _LATBbits 0 3 -> -> 0 `i `uc ]
+}
+[e :U 394 ]
+[; ;ext_int.c: 69: do { LATDbits.LATD7 = 0; } while(0);
+"69
+[e :U 398 ]
+{
+[e = . . _LATDbits 0 7 -> -> 0 `i `uc ]
+}
 [e :U 397 ]
-[; ;ext_int.c: 72: Cont2=0;
-"72
+[; ;ext_int.c: 70: Cont2=0;
+"70
 [e = _Cont2 -> 0 `i ]
-[; ;ext_int.c: 73: var=0;
-"73
+[; ;ext_int.c: 71: var=0;
+"71
 [e = _var -> 0 `i ]
-[; ;ext_int.c: 74: if(PORTBbits.RB2==0 || PORTBbits.RB1==0 ){
-"74
+[; ;ext_int.c: 72: if(PORTBbits.RB2==0 || PORTBbits.RB1==0 ){
+"72
 [e $ ! || == -> . . _PORTBbits 0 2 `i -> 0 `i == -> . . _PORTBbits 0 1 `i -> 0 `i 399  ]
 {
-[; ;ext_int.c: 75: printf("Por: Breismam Rueda\n\r");
-"75
+[; ;ext_int.c: 73: printf("Por: Breismam Rueda\n\r");
+"73
 [e ( _printf :s 5C ]
+[; ;ext_int.c: 74: RetSeg(1);
+"74
+[e ( _RetSeg (1 -> 1 `i ]
+[; ;ext_int.c: 75: printf("Para: Guillermo Sandoval\n\r");
+"75
+[e ( _printf :s 6C ]
 [; ;ext_int.c: 76: RetSeg(1);
 "76
 [e ( _RetSeg (1 -> 1 `i ]
-[; ;ext_int.c: 77: printf("Para: Guillermo Sandoval\n\r");
 "77
-[e ( _printf :s 6C ]
-[; ;ext_int.c: 78: RetSeg(1);
-"78
-[e ( _RetSeg (1 -> 1 `i ]
-"79
 }
 [e :U 399 ]
-[; ;ext_int.c: 79: }
-[; ;ext_int.c: 80: asm("reset");
-"80
+[; ;ext_int.c: 77: }
+[; ;ext_int.c: 78: asm("reset");
+"78
 [; <" reset ;# ">
-"81
+"79
 }
-[e :U 387 ]
-"64
-[e $U 388  ]
-[e :U 389 ]
-[; ;ext_int.c: 81: }
-[; ;ext_int.c: 82: }
-"82
+[e :U 381 ]
+"60
+[e $U 382  ]
+[e :U 383 ]
+[; ;ext_int.c: 79: }
+[; ;ext_int.c: 80: }
+"80
 [e :UE 380 ]
 }
-"84
+"82
 [v _EXT_INT_Initialize `(v ~T0 @X0 1 ef ]
-"85
+"83
 {
-[; ;ext_int.c: 84: void EXT_INT_Initialize(void)
-[; ;ext_int.c: 85: {
+[; ;ext_int.c: 82: void EXT_INT_Initialize(void)
+[; ;ext_int.c: 83: {
 [e :U _EXT_INT_Initialize ]
 [f ]
-[; ;ext_int.c: 89: (INTCONbits.INTF = 0);
-"89
+[; ;ext_int.c: 87: (INTCONbits.INTF = 0);
+"87
 [e = . . _INTCONbits 0 1 -> -> 0 `i `uc ]
-[; ;ext_int.c: 90: (OPTION_REGbits.INTEDG = 0);
-"90
+[; ;ext_int.c: 88: (OPTION_REGbits.INTEDG = 0);
+"88
 [e = . . _OPTION_REGbits 0 6 -> -> 0 `i `uc ]
-[; ;ext_int.c: 92: INT_SetInterruptHandler(INT_DefaultInterruptHandler);
-"92
+[; ;ext_int.c: 90: INT_SetInterruptHandler(INT_DefaultInterruptHandler);
+"90
 [e ( _INT_SetInterruptHandler (1 &U _INT_DefaultInterruptHandler ]
-[; ;ext_int.c: 93: (INTCONbits.INTE = 1);
-"93
+[; ;ext_int.c: 91: (INTCONbits.INTE = 1);
+"91
 [e = . . _INTCONbits 0 4 -> -> 1 `i `uc ]
-[; ;ext_int.c: 95: }
-"95
+[; ;ext_int.c: 93: }
+"93
 [e :UE 400 ]
 }
 [p f _printf 8388608 ]
