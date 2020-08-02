@@ -115,3 +115,18 @@ void Rutina_inicio (void){
     RetmilSeg(200);
     LedMin5_SetLow();
 }
+
+void Abierto (void){
+    Buzzer_SetHigh();
+    RetmilSeg(200);
+    Buzzer_SetHigh();
+    RetmilSeg(200);
+    Buzzer_SetHigh();
+    RetmilSeg(200);
+    Buzzer_SetHigh();
+    RetmilSeg(200);
+    Buzzer_SetHigh();
+    RetmilSeg(200);
+    Buzzer_SetHigh();
+    RetmilSeg(200);
+}
