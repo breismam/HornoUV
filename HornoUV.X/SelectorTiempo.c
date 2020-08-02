@@ -118,15 +118,25 @@ void Rutina_inicio (void){
 
 void Abierto (void){
     Buzzer_SetHigh();
-    RetmilSeg(200);
+    RetmilSeg(80);
     Buzzer_SetLow();
-    RetmilSeg(200);
+    RetmilSeg(80);
     Buzzer_SetHigh();
-    RetmilSeg(200);
+    RetmilSeg(80);
     Buzzer_SetLow();
-    RetmilSeg(200);
+    RetmilSeg(80);
     Buzzer_SetHigh();
-    RetmilSeg(200);
+    RetmilSeg(80);
     Buzzer_SetLow();
-    RetmilSeg(200);
+    RetmilSeg(80);
+    Buzzer_SetHigh();
+    RetmilSeg(80);
+    Buzzer_SetLow();
+    RetmilSeg(80);
+    Buzzer_SetHigh();
+    RetmilSeg(80);
+    Buzzer_SetLow();
+    RetmilSeg(80);
+    Buzzer_SetHigh();
+    RetmilSeg(80);
 }
