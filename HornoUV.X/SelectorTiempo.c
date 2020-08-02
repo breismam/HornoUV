@@ -119,14 +119,14 @@ void Rutina_inicio (void){
 void Abierto (void){
     Buzzer_SetHigh();
     RetmilSeg(200);
-    Buzzer_SetHigh();
+    Buzzer_SetLow();
     RetmilSeg(200);
     Buzzer_SetHigh();
     RetmilSeg(200);
-    Buzzer_SetHigh();
+    Buzzer_SetLow();
     RetmilSeg(200);
     Buzzer_SetHigh();
     RetmilSeg(200);
-    Buzzer_SetHigh();
+    Buzzer_SetLow();
     RetmilSeg(200);
 }
