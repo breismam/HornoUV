@@ -1,7 +1,7 @@
 
 
 Microchip MPLAB XC8 Assembler V2.10 build 88905656 
-                                                                                               Tue Jun 16 13:25:33 2020
+                                                                                               Thu Sep 24 22:35:24 2020
 
 Microchip MPLAB XC8 C Compiler v2.10 (Free license) build 20190730164152 Og1 
      1                           	processor	16F1937
@@ -2401,8 +2401,8 @@ Microchip MPLAB XC8 C Compiler v2.10 (Free license) build 20190730164152 Og1
   2387  0038                     __ptext1:	
   2388 ;; *************** function _TiempoProgramado *****************
   2389 ;; Defined at:
-  2390 ;;		line 27 in file "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno
-      + UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c"
+  2390 ;;		line 27 in file "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X
+      +/SelectorTiempo.c"
   2391 ;; Parameters:    Size  Location     Type
   2392 ;;		None
   2393 ;; Auto vars:     Size  Location     Type
@@ -2866,8 +2866,8 @@ Microchip MPLAB XC8 C Compiler v2.10 (Free license) build 20190730164152 Og1
   2846  0293                     __ptext5:	
   2847 ;; *************** function _RetmilSeg *****************
   2848 ;; Defined at:
-  2849 ;;		line 49 in file "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno
-      + UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c"
+  2849 ;;		line 49 in file "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X
+      +/Retardos.c"
   2850 ;; Parameters:    Size  Location     Type
   2851 ;;  a               2    0[BANK0 ] int 
   2852 ;; Auto vars:     Size  Location     Type
@@ -3615,8 +3615,8 @@ Microchip MPLAB XC8 C Compiler v2.10 (Free license) build 20190730164152 Og1
   3594  013D                     __ptext16:	
   3595 ;; *************** function _RetMin *****************
   3596 ;; Defined at:
-  3597 ;;		line 66 in file "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno
-      + UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c"
+  3597 ;;		line 66 in file "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X
+      +/Retardos.c"
   3598 ;; Parameters:    Size  Location     Type
   3599 ;;  a               2    6[BANK0 ] int 
   3600 ;; Auto vars:     Size  Location     Type
@@ -4398,8 +4398,8 @@ Microchip MPLAB XC8 C Compiler v2.10 (Free license) build 20190730164152 Og1
   4371  016A                     __ptext26:	
   4372 ;; *************** function _RetSeg *****************
   4373 ;; Defined at:
-  4374 ;;		line 57 in file "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno
-      + UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c"
+  4374 ;;		line 57 in file "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X
+      +/Retardos.c"
   4375 ;; Parameters:    Size  Location     Type
   4376 ;;  a               2    6[COMMON] int 
   4377 ;; Auto vars:     Size  Location     Type
@@ -4943,7 +4943,7 @@ SFR31                0      0       0      32        0.0%
 
 
 Microchip Technology PIC Macro Assembler V2.10 build 88905656 
-Symbol Table                                                                                   Tue Jun 16 13:25:33 2020
+Symbol Table                                                                                   Thu Sep 24 22:35:24 2020
 
                              ??i1_EUSART_Write 0070                                     __CFG_CP$ON 0000  
                     __size_of_TiempoProgramado 0085                                             l43 01D9  

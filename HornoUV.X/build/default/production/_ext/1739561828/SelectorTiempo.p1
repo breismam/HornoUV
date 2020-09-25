@@ -20,7 +20,7 @@ Version 3.2 HI-TECH Software Intermediate Code
 [v _LATDbits `VS119 ~T0 @X0 0 e@271 ]
 "195 C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\c90\stdio.h
 [v _printf `(i ~T0 @X0 0 ev`*Cuc ]
-"91 D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.h
+"91 D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.h
 [v _RetmilSeg `(i ~T0 @X0 0 ef1`i ]
 [; ;xc.h: 18: extern const char __xc8_OPTIM_SPEED;
 [; ;xc.h: 20: extern double __fpnormalize(double);
@@ -3339,13 +3339,13 @@ Version 3.2 HI-TECH Software Intermediate Code
 [; ;Retardos.h: 92: int RetmicroSeg(int a);
 [; ;pin_manager.h: 252: void PIN_MANAGER_Initialize (void);
 [; ;pin_manager.h: 264: void PIN_MANAGER_IOC(void);
-"83 D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.h
+"83 D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.h
 [v _Cont2 `i ~T0 @X0 1 e ]
 [; ;SelectorTiempo.h: 83: int Cont2;
 "84
 [v _Cont `i ~T0 @X0 1 e ]
 [; ;SelectorTiempo.h: 84: int Cont;
-"22 D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
+"22 D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
 [v _tiempo1 `i ~T0 @X0 1 e ]
 [i _tiempo1
 -> 100 `i

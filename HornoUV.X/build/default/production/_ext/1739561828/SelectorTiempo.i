@@ -1,5 +1,5 @@
 
-# 1 "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c"
+# 1 "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c"
 
 # 18 "C:\Program Files (x86)\Microchip\xc8\v2.10\pic\include\xc.h"
 extern const char __xc8_OPTIM_SPEED;
@@ -5351,55 +5351,74 @@ extern int vsscanf(const char *, const char *, va_list) __attribute__((unsupport
 extern int sprintf(char *, const char *, ...);
 extern int printf(const char *, ...);
 
-# 89 "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.h"
+# 89 "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.h"
 int RetMin(int a);
 int RetSeg(int a);
 int RetmilSeg(int a);
 int RetmicroSeg(int a);
 
+# 252 "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/mcc_generated_files/pin_manager.h"
+void PIN_MANAGER_Initialize (void);
 
-# 28 "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c"
-#pragma warning disable 41
-#pragma warning disable 49
-#pragma warning disable 50
-#pragma warning disable 52
-#pragma warning disable 58
-#pragma warning disable 60
-#pragma warning disable 62
-#pragma warning disable 71
+# 264
+void PIN_MANAGER_IOC(void);
 
-# 41
-int RetmicroSeg(int a)
-{
-for (int x=0; x<=(a/1000);x++)
-{
-_delay((unsigned long)((1)*(4000000/4000.0)));
-__nop();
-}
-}
-int RetmilSeg(int a)
-{
-for (int x=0; x<=(a);x++)
-{
-_delay((unsigned long)((1)*(4000000/4000.0)));
-__nop();
-}
-}
-int RetSeg(int a)
-{
-for (int x=0; x<=(a*1000); x++)
-{
-_delay((unsigned long)((1)*(4000000/4000.0)));
-__nop();
-}
-}
+# 83 "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.h"
+int Cont2;
+int Cont;
 
-int RetMin(int a)
-{
-for (int x=0; x<=(a*1000);x++)
-{
-_delay((unsigned long)((60)*(4000000/4000.0)));
-__nop();
-}
-}
+# 22 "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c"
+int tiempo1=100;
+int min5=5;
+int min10=10;
+int min15=15;
 
+void TiempoProgramado(void) {
+
+if(PORTBbits.RB1==0){
+Cont=Cont+1;
+}
+switch (Cont){
+case 1:
+Cont2=min5;
+Cont=1;
+do { LATDbits.LATD4 = 1; } while(0);
+do { LATDbits.LATD5 = 0; } while(0);
+do { LATDbits.LATD6 = 0; } while(0);
+printf("5 minutos\n\r");
+RetmilSeg(tiempo1);
+break;
+case 2:
+Cont2=min10;
+Cont=2;
+do { LATDbits.LATD4 = 0; } while(0);
+do { LATDbits.LATD5 = 1; } while(0);
+do { LATDbits.LATD6 = 0; } while(0);
+printf("10 minutos\n\r");
+RetmilSeg(tiempo1);
+break;
+case 3:
+Cont2=min15;
+Cont=3;
+do { LATDbits.LATD4 = 0; } while(0);
+do { LATDbits.LATD5 = 0; } while(0);
+do { LATDbits.LATD6 = 1; } while(0);
+printf("15 minutos\n\r");
+RetmilSeg(tiempo1);
+break;
+case 4:
+Cont=1;
+do { LATDbits.LATD5 = 0; } while(0);
+do { LATDbits.LATD6 = 0; } while(0);
+do { LATDbits.LATD4 = 1; } while(0);
+RetmilSeg(tiempo1);
+break;
+default:
+do { LATDbits.LATD4 = 0; } while(0);
+do { LATDbits.LATD5 = 0; } while(0);
+do { LATDbits.LATD6 = 0; } while(0);
+printf("No hay tiempos programados\n\r");
+RetmilSeg(10);
+break;
+}
+}

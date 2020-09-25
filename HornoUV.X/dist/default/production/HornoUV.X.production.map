@@ -5,7 +5,7 @@ Linker command line:
 -W-3 --edf=C:\Program Files (x86)\Microchip\xc8\v2.10\pic\dat\en_msgs.txt \
   -cs -h+dist/default/production\HornoUV.X.production.sym \
   --cmf=dist/default/production\HornoUV.X.production.cmf -z -Q16F1937 \
-  -oC:\Users\ponch\AppData\Local\Temp\sgec.2 --defsym=__MPLAB_BUILD=1 \
+  -oC:\Users\ponch\AppData\Local\Temp\scjk.2 --defsym=__MPLAB_BUILD=1 \
   -Mdist/default/production/HornoUV.X.production.map -E1 -ver=XC8 \
   --acfsm=1493 -ASTACK=02020h-021EFh -pstack=STACK -ACODE=00h-07FFhx4 \
   -ASTRCODE=00h-01FFFh -ASTRING=00h-0FFhx32 -ACONST=00h-0FFhx32 \
@@ -30,7 +30,7 @@ Linker command line:
   -pconfig=CONFIG -DCONFIG=2 -AIDLOC=08000h-08003h -pidloc=IDLOC -DIDLOC=2 \
   -AEEDATA=00h-0FFh/0F000h -peeprom_data=EEDATA -DEEDATA=2 -DCODE=2 \
   -DSTRCODE=2 -DSTRING=2 -DCONST=2 -DENTRY=2 -k \
-  C:\Users\ponch\AppData\Local\Temp\sgec.o \
+  C:\Users\ponch\AppData\Local\Temp\scjk.o \
   dist/default/production\HornoUV.X.production.o 
 
 Object code version is 3.11
@@ -40,7 +40,7 @@ Machine type is 16F1937
 
 
                 Name                               Link     Load   Length Selector   Space Scale
-C:\Users\ponch\AppData\Local\Temp\sgec.o
+C:\Users\ponch\AppData\Local\Temp\scjk.o
                 end_init                             1F       1F        2        8       0
                 reset_vec                             0        0        2        0       0
                 config                             8007     8007        2    1000E       0
@@ -870,7 +870,7 @@ Total ram usage:        0 bytes
 
  *************** function _TiempoProgramado *****************
  Defined at:
-		line 27 in file "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c"
+		line 27 in file "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c"
  Parameters:    Size  Location     Type
 		None
  Auto vars:     Size  Location     Type
@@ -1002,7 +1002,7 @@ Total ram usage:        1 bytes
 
  *************** function _RetmilSeg *****************
  Defined at:
-		line 49 in file "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c"
+		line 49 in file "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c"
  Parameters:    Size  Location     Type
   a               2    0[BANK0 ] int 
  Auto vars:     Size  Location     Type
@@ -1343,7 +1343,7 @@ Total ram usage:        2 bytes
 
  *************** function _RetMin *****************
  Defined at:
-		line 66 in file "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c"
+		line 66 in file "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c"
  Parameters:    Size  Location     Type
   a               2    6[BANK0 ] int 
  Auto vars:     Size  Location     Type
@@ -1657,7 +1657,7 @@ Total ram usage:        1 bytes
 
  *************** function _RetSeg *****************
  Defined at:
-		line 57 in file "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c"
+		line 57 in file "D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c"
  Parameters:    Size  Location     Type
   a               2    6[COMMON] int 
  Auto vars:     Size  Location     Type
@@ -1719,6 +1719,13 @@ Total ram usage:        6 bytes
 MODULE INFORMATION
 
 Module		Function		Class		Link	Load	Size
+D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
+		_RetSeg        		CODE           	016A	0000	39
+		_RetMin        		CODE           	013D	0000	46
+		_RetmilSeg     		CODE           	0293	0000	30
+
+D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c estimated size: 115
+
 mcc_generated_files/interrupt_manager.c
 		_INTERRUPT_InterruptManager		CODE           	0004	0000	28
 
@@ -1735,11 +1742,6 @@ mcc_generated_files/pin_manager.c
 
 mcc_generated_files/pin_manager.c estimated size: 40
 
-D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-		_TiempoProgramado		CODE           	0038	0000	134
-
-D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c estimated size: 134
-
 mcc_generated_files/ext_int.c
 		_INT_DefaultInterruptHandler		CODE           	00BD	0000	79
 		_EXT_INT_Initialize		CODE           	031F	0000	14
@@ -1748,13 +1750,6 @@ mcc_generated_files/ext_int.c
 		_INT_ISR       		CODE           	0387	0000	6
 
 mcc_generated_files/ext_int.c estimated size: 120
-
-D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
-		_RetSeg        		CODE           	016A	0000	39
-		_RetMin        		CODE           	013D	0000	46
-		_RetmilSeg     		CODE           	0293	0000	30
-
-D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c estimated size: 115
 
 shared
 		i1_printf      		CODE           	0258	0000	31
@@ -1771,6 +1766,11 @@ mcc_generated_files/mcc.c
 		_SYSTEM_Initialize		CODE           	02F5	0000	17
 
 mcc_generated_files/mcc.c estimated size: 30
+
+D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+		_TiempoProgramado		CODE           	0038	0000	134
+
+D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c estimated size: 134
 
 mcc_generated_files/eusart.c
 		_putch         		CODE           	0355	0000	8

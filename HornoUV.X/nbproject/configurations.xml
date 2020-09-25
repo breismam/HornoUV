@@ -35,8 +35,8 @@
         <itemPath>mcc_generated_files/ext_int.c</itemPath>
       </logicalFolder>
       <itemPath>main.c</itemPath>
-      <itemPath>D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c</itemPath>
-      <itemPath>D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c</itemPath>
+      <itemPath>D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c</itemPath>
+      <itemPath>D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c</itemPath>
     </logicalFolder>
     <logicalFolder name="ExternalFiles"
                    displayName="Important Files"
@@ -48,6 +48,7 @@
   <sourceRootList>
     <Elem>C:\Users\ponch\OneDrive\Desktop\HornoUV.X</Elem>
     <Elem>D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X</Elem>
+    <Elem>D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X</Elem>
   </sourceRootList>
   <projectmakefile>Makefile</projectmakefile>
   <confs>

@@ -3321,7 +3321,7 @@ Version 3.2 HI-TECH Software Intermediate Code
 [; ;Retardos.h: 90: int RetSeg(int a);
 [; ;Retardos.h: 91: int RetmilSeg(int a);
 [; ;Retardos.h: 92: int RetmicroSeg(int a);
-"28 D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
+"28 D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
 [p n 41 ]
 "29
 [p n 49 ]

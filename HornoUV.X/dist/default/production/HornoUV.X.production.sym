@@ -467,7 +467,7 @@ stringtext6 60A 63D STRCODE 60A 0
 text10 63E 721 CODE 63E 0
 %locals
 dist/default/production\HornoUV.X.production.o
-C:\Users\ponch\AppData\Local\Temp\sgec.s
+C:\Users\ponch\AppData\Local\Temp\scjk.s
 3640 21 0 CODE 0
 3643 21 0 CODE 0
 3703 21 0 CODE 0
@@ -511,7 +511,7 @@ main.c
 81 129 0 CODE 0
 82 12A 0 CODE 0
 87 132 0 CODE 0
-D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
+D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
 27 38 0 CODE 0
 29 38 0 CODE 0
 30 3D 0 CODE 0
@@ -564,7 +564,7 @@ mcc_generated_files/eusart.c
 134 33B 0 CODE 0
 138 33F 0 CODE 0
 139 342 0 CODE 0
-D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
+D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
 49 293 0 CODE 0
 51 293 0 CODE 0
 53 297 0 CODE 0
@@ -641,7 +641,7 @@ mcc_generated_files/eusart.c
 174 37B 0 CODE 0
 175 37B 0 CODE 0
 176 380 0 CODE 0
-D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
+D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
 66 13D 0 CODE 0
 68 13D 0 CODE 0
 70 141 0 CODE 0
@@ -715,7 +715,7 @@ mcc_generated_files/eusart.c
 134 344 0 CODE 0
 138 349 0 CODE 0
 139 34C 0 CODE 0
-D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
+D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
 57 16A 0 CODE 0
 59 16A 0 CODE 0
 61 16D 0 CODE 0

@@ -70,12 +70,12 @@ void PIN_MANAGER_Initialize(void)
     TRISA = 0xFF;
     TRISB = 0xF7;
     TRISC = 0xBF;
-    TRISD = 0x0F;
+    TRISD = 0x07;
 
     /**
     ANSELx registers
     */
-    ANSELD = 0xFF;
+    ANSELD = 0xF7;
     ANSELB = 0x08;
     ANSELE = 0x07;
     ANSELA = 0x3F;

@@ -56,7 +56,7 @@ bssBANK0 BANK0 1 3B 3B 5 1
 idataBANK0 CODE 0 34D 34D 8 2
 dataBANK0 BANK0 1 33 33 8 1
 bssCOMMON COMMON 1 7B 7B 2 1
-$C:\Users\ponch\AppData\Local\Temp\sgec.o
+$C:\Users\ponch\AppData\Local\Temp\scjk.o
 reset_vec CODE 0 0 0 2 2
 end_init CODE 0 1F 1F 2 2
 config CONFIG 0 8007 8007 2 2
@@ -141,36 +141,36 @@ STRING 391-1FFF 2
 # All other numeric values are in decimal.
 %LINETAB
 $dist/default/production\HornoUV.X.production.o
-21 cinit CODE >3640:C:\Users\ponch\AppData\Local\Temp\sgec.s
-21 cinit CODE >3643:C:\Users\ponch\AppData\Local\Temp\sgec.s
-21 cinit CODE >3703:C:\Users\ponch\AppData\Local\Temp\sgec.s
-22 cinit CODE >3704:C:\Users\ponch\AppData\Local\Temp\sgec.s
-23 cinit CODE >3705:C:\Users\ponch\AppData\Local\Temp\sgec.s
-24 cinit CODE >3706:C:\Users\ponch\AppData\Local\Temp\sgec.s
-25 cinit CODE >3707:C:\Users\ponch\AppData\Local\Temp\sgec.s
-26 cinit CODE >3708:C:\Users\ponch\AppData\Local\Temp\sgec.s
-27 cinit CODE >3709:C:\Users\ponch\AppData\Local\Temp\sgec.s
-28 cinit CODE >3710:C:\Users\ponch\AppData\Local\Temp\sgec.s
-29 cinit CODE >3711:C:\Users\ponch\AppData\Local\Temp\sgec.s
-2A cinit CODE >3712:C:\Users\ponch\AppData\Local\Temp\sgec.s
-2D cinit CODE >3717:C:\Users\ponch\AppData\Local\Temp\sgec.s
-2E cinit CODE >3718:C:\Users\ponch\AppData\Local\Temp\sgec.s
-2F cinit CODE >3722:C:\Users\ponch\AppData\Local\Temp\sgec.s
-30 cinit CODE >3723:C:\Users\ponch\AppData\Local\Temp\sgec.s
-31 cinit CODE >3724:C:\Users\ponch\AppData\Local\Temp\sgec.s
-32 cinit CODE >3725:C:\Users\ponch\AppData\Local\Temp\sgec.s
-33 cinit CODE >3726:C:\Users\ponch\AppData\Local\Temp\sgec.s
-34 cinit CODE >3732:C:\Users\ponch\AppData\Local\Temp\sgec.s
-34 cinit CODE >3734:C:\Users\ponch\AppData\Local\Temp\sgec.s
-35 cinit CODE >3735:C:\Users\ponch\AppData\Local\Temp\sgec.s
-36 cinit CODE >3736:C:\Users\ponch\AppData\Local\Temp\sgec.s
-4 intentry CODE >52:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/interrupt_manager.c
-6 intentry CODE >55:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/interrupt_manager.c
-E intentry CODE >57:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/interrupt_manager.c
-11 intentry CODE >58:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/interrupt_manager.c
-12 intentry CODE >59:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/interrupt_manager.c
-1A intentry CODE >61:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/interrupt_manager.c
-1D intentry CODE >67:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/interrupt_manager.c
+21 cinit CODE >3640:C:\Users\ponch\AppData\Local\Temp\scjk.s
+21 cinit CODE >3643:C:\Users\ponch\AppData\Local\Temp\scjk.s
+21 cinit CODE >3703:C:\Users\ponch\AppData\Local\Temp\scjk.s
+22 cinit CODE >3704:C:\Users\ponch\AppData\Local\Temp\scjk.s
+23 cinit CODE >3705:C:\Users\ponch\AppData\Local\Temp\scjk.s
+24 cinit CODE >3706:C:\Users\ponch\AppData\Local\Temp\scjk.s
+25 cinit CODE >3707:C:\Users\ponch\AppData\Local\Temp\scjk.s
+26 cinit CODE >3708:C:\Users\ponch\AppData\Local\Temp\scjk.s
+27 cinit CODE >3709:C:\Users\ponch\AppData\Local\Temp\scjk.s
+28 cinit CODE >3710:C:\Users\ponch\AppData\Local\Temp\scjk.s
+29 cinit CODE >3711:C:\Users\ponch\AppData\Local\Temp\scjk.s
+2A cinit CODE >3712:C:\Users\ponch\AppData\Local\Temp\scjk.s
+2D cinit CODE >3717:C:\Users\ponch\AppData\Local\Temp\scjk.s
+2E cinit CODE >3718:C:\Users\ponch\AppData\Local\Temp\scjk.s
+2F cinit CODE >3722:C:\Users\ponch\AppData\Local\Temp\scjk.s
+30 cinit CODE >3723:C:\Users\ponch\AppData\Local\Temp\scjk.s
+31 cinit CODE >3724:C:\Users\ponch\AppData\Local\Temp\scjk.s
+32 cinit CODE >3725:C:\Users\ponch\AppData\Local\Temp\scjk.s
+33 cinit CODE >3726:C:\Users\ponch\AppData\Local\Temp\scjk.s
+34 cinit CODE >3732:C:\Users\ponch\AppData\Local\Temp\scjk.s
+34 cinit CODE >3734:C:\Users\ponch\AppData\Local\Temp\scjk.s
+35 cinit CODE >3735:C:\Users\ponch\AppData\Local\Temp\scjk.s
+36 cinit CODE >3736:C:\Users\ponch\AppData\Local\Temp\scjk.s
+4 intentry CODE >52:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/interrupt_manager.c
+6 intentry CODE >55:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/interrupt_manager.c
+E intentry CODE >57:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/interrupt_manager.c
+11 intentry CODE >58:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/interrupt_manager.c
+12 intentry CODE >59:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/interrupt_manager.c
+1A intentry CODE >61:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/interrupt_manager.c
+1D intentry CODE >67:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/interrupt_manager.c
 239 text27 CODE >15:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\Umul16.c
 239 text27 CODE >43:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\Umul16.c
 23B text27 CODE >45:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\Umul16.c
@@ -180,56 +180,56 @@ E intentry CODE >57:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronic
 24D text27 CODE >49:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\Umul16.c
 253 text27 CODE >52:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\Umul16.c
 257 text27 CODE >53:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\Umul16.c
-16A text26 CODE >57:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
-16A text26 CODE >59:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
-16D text26 CODE >61:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
-171 text26 CODE >62:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
-172 text26 CODE >59:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
-18F text26 CODE >64:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
-343 text25 CODE >132:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-344 text25 CODE >134:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-344 text25 CODE >136:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-349 text25 CODE >138:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-34C text25 CODE >139:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-381 text24 CODE >146:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-382 text24 CODE >148:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-386 text24 CODE >149:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
+16A text26 CODE >57:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
+16A text26 CODE >59:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
+16D text26 CODE >61:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
+171 text26 CODE >62:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
+172 text26 CODE >59:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
+18F text26 CODE >64:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
+343 text25 CODE >132:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+344 text25 CODE >134:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+344 text25 CODE >136:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+349 text25 CODE >138:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+34C text25 CODE >139:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+381 text24 CODE >146:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+382 text24 CODE >148:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+386 text24 CODE >149:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
 258 text23 CODE >477:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\doprnt.c
 258 text23 CODE >550:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\doprnt.c
 25C text23 CODE >553:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\doprnt.c
 25D text23 CODE >558:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\doprnt.c
 261 text23 CODE >553:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\doprnt.c
 275 text23 CODE >1567:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\doprnt.c
-BD text22 CODE >57:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-BD text22 CODE >60:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-BD text22 CODE >61:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-C4 text22 CODE >62:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-CB text22 CODE >63:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-D2 text22 CODE >64:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-D9 text22 CODE >65:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-DB text22 CODE >66:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-DC text22 CODE >67:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-DD text22 CODE >68:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-DE text22 CODE >69:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-DF text22 CODE >70:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-E2 text22 CODE >71:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-E4 text22 CODE >72:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-EC text22 CODE >73:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-F3 text22 CODE >74:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-FA text22 CODE >75:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-101 text22 CODE >76:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-108 text22 CODE >77:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-108 text22 CODE >78:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-32C text21 CODE >44:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-32C text21 CODE >47:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-333 text21 CODE >49:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-338 text21 CODE >51:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-387 text20 CODE >35:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-387 text20 CODE >37:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-388 text20 CODE >40:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-38B text20 CODE >41:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-390 text19 CODE >105:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-390 text19 CODE >107:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
+BD text22 CODE >57:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+BD text22 CODE >60:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+BD text22 CODE >61:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+C4 text22 CODE >62:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+CB text22 CODE >63:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+D2 text22 CODE >64:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+D9 text22 CODE >65:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+DB text22 CODE >66:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+DC text22 CODE >67:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+DD text22 CODE >68:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+DE text22 CODE >69:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+DF text22 CODE >70:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+E2 text22 CODE >71:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+E4 text22 CODE >72:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+EC text22 CODE >73:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+F3 text22 CODE >74:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+FA text22 CODE >75:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+101 text22 CODE >76:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+108 text22 CODE >77:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+108 text22 CODE >78:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+32C text21 CODE >44:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+32C text21 CODE >47:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+333 text21 CODE >49:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+338 text21 CODE >51:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+387 text20 CODE >35:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+387 text20 CODE >37:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+388 text20 CODE >40:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+38B text20 CODE >41:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+390 text19 CODE >105:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+390 text19 CODE >107:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
 1FA text17 CODE >15:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\Umul16.c
 1FA text17 CODE >43:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\Umul16.c
 1FD text17 CODE >45:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\Umul16.c
@@ -239,151 +239,151 @@ FA text22 CODE >75:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics
 20F text17 CODE >49:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\Umul16.c
 215 text17 CODE >52:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\Umul16.c
 219 text17 CODE >53:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\Umul16.c
-13D text16 CODE >66:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
-13D text16 CODE >68:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
-141 text16 CODE >70:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
-149 text16 CODE >71:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
-14A text16 CODE >68:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
-169 text16 CODE >73:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
-37B text15 CODE >174:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-37B text15 CODE >175:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-380 text15 CODE >176:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-375 text14 CODE >166:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-375 text14 CODE >167:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-37A text14 CODE >168:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-36F text13 CODE >170:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-36F text13 CODE >171:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-374 text13 CODE >172:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-1B5 text12 CODE >66:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-1B5 text12 CODE >71:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-1B8 text12 CODE >74:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-1BA text12 CODE >77:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-1BC text12 CODE >80:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-1BE text12 CODE >83:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-1BF text12 CODE >86:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-1C7 text12 CODE >87:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-1CF text12 CODE >88:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-1D7 text12 CODE >90:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-1D9 text12 CODE >92:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-369 text11 CODE >53:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-369 text11 CODE >54:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-36E text11 CODE >55:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-31F text10 CODE >82:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-31F text10 CODE >87:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-320 text10 CODE >88:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-322 text10 CODE >90:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-32A text10 CODE >91:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-32B text10 CODE >93:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/ext_int.c
-35C text9 CODE >60:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/mcc.c
-35C text9 CODE >63:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/mcc.c
-35F text9 CODE >65:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/mcc.c
-360 text9 CODE >67:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/mcc.c
-362 text9 CODE >68:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/mcc.c
-190 text8 CODE >55:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-190 text8 CODE >60:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-192 text8 CODE >61:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-193 text8 CODE >62:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-194 text8 CODE >63:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-195 text8 CODE >64:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-196 text8 CODE >69:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-199 text8 CODE >70:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-19B text8 CODE >71:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-19D text8 CODE >72:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-19F text8 CODE >73:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-1A1 text8 CODE >78:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-1A4 text8 CODE >79:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-1A6 text8 CODE >80:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-1A8 text8 CODE >81:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-1AA text8 CODE >86:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-1AD text8 CODE >87:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-1AF text8 CODE >88:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-1B1 text8 CODE >94:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-1B3 text8 CODE >101:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-1B4 text8 CODE >103:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/pin_manager.c
-38C text7 CODE >70:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/mcc.c
-38C text7 CODE >73:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/mcc.c
-38F text7 CODE >74:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/mcc.c
-2F5 text6 CODE >50:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/mcc.c
-2F5 text6 CODE >53:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/mcc.c
-2F8 text6 CODE >54:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/mcc.c
-2FB text6 CODE >55:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/mcc.c
-2FE text6 CODE >56:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/mcc.c
-301 text6 CODE >57:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/mcc.c
-304 text6 CODE >58:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/mcc.c
-293 text5 CODE >49:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
-293 text5 CODE >51:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
-297 text5 CODE >53:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
-29B text5 CODE >54:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
-29C text5 CODE >51:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
-2AF text5 CODE >56:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/Retardos.c
-339 text4 CODE >132:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-33B text4 CODE >134:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-33B text4 CODE >136:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-33F text4 CODE >138:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-342 text4 CODE >139:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-355 text3 CODE >146:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-357 text3 CODE >148:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
-35B text3 CODE >149:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\mcc_generated_files/eusart.c
+13D text16 CODE >66:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
+13D text16 CODE >68:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
+141 text16 CODE >70:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
+149 text16 CODE >71:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
+14A text16 CODE >68:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
+169 text16 CODE >73:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
+37B text15 CODE >174:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+37B text15 CODE >175:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+380 text15 CODE >176:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+375 text14 CODE >166:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+375 text14 CODE >167:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+37A text14 CODE >168:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+36F text13 CODE >170:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+36F text13 CODE >171:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+374 text13 CODE >172:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+1B5 text12 CODE >66:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+1B5 text12 CODE >71:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+1B8 text12 CODE >74:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+1BA text12 CODE >77:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+1BC text12 CODE >80:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+1BE text12 CODE >83:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+1BF text12 CODE >86:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+1C7 text12 CODE >87:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+1CF text12 CODE >88:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+1D7 text12 CODE >90:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+1D9 text12 CODE >92:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+369 text11 CODE >53:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+369 text11 CODE >54:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+36E text11 CODE >55:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+31F text10 CODE >82:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+31F text10 CODE >87:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+320 text10 CODE >88:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+322 text10 CODE >90:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+32A text10 CODE >91:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+32B text10 CODE >93:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/ext_int.c
+35C text9 CODE >60:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/mcc.c
+35C text9 CODE >63:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/mcc.c
+35F text9 CODE >65:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/mcc.c
+360 text9 CODE >67:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/mcc.c
+362 text9 CODE >68:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/mcc.c
+190 text8 CODE >55:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+190 text8 CODE >60:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+192 text8 CODE >61:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+193 text8 CODE >62:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+194 text8 CODE >63:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+195 text8 CODE >64:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+196 text8 CODE >69:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+199 text8 CODE >70:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+19B text8 CODE >71:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+19D text8 CODE >72:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+19F text8 CODE >73:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+1A1 text8 CODE >78:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+1A4 text8 CODE >79:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+1A6 text8 CODE >80:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+1A8 text8 CODE >81:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+1AA text8 CODE >86:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+1AD text8 CODE >87:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+1AF text8 CODE >88:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+1B1 text8 CODE >94:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+1B3 text8 CODE >101:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+1B4 text8 CODE >103:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/pin_manager.c
+38C text7 CODE >70:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/mcc.c
+38C text7 CODE >73:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/mcc.c
+38F text7 CODE >74:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/mcc.c
+2F5 text6 CODE >50:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/mcc.c
+2F5 text6 CODE >53:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/mcc.c
+2F8 text6 CODE >54:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/mcc.c
+2FB text6 CODE >55:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/mcc.c
+2FE text6 CODE >56:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/mcc.c
+301 text6 CODE >57:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/mcc.c
+304 text6 CODE >58:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/mcc.c
+293 text5 CODE >49:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
+293 text5 CODE >51:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
+297 text5 CODE >53:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
+29B text5 CODE >54:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
+29C text5 CODE >51:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
+2AF text5 CODE >56:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/Retardos.c
+339 text4 CODE >132:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+33B text4 CODE >134:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+33B text4 CODE >136:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+33F text4 CODE >138:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+342 text4 CODE >139:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+355 text3 CODE >146:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+357 text3 CODE >148:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
+35B text3 CODE >149:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\mcc_generated_files/eusart.c
 1DA text2 CODE >477:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\doprnt.c
 1DA text2 CODE >550:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\doprnt.c
 1DF text2 CODE >553:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\doprnt.c
 1E0 text2 CODE >558:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\doprnt.c
 1E4 text2 CODE >553:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\doprnt.c
 1F9 text2 CODE >1567:C:\Program Files (x86)\Microchip\xc8\v2.10\pic\sources\c90\common\doprnt.c
-38 text1 CODE >27:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-38 text1 CODE >29:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-3D text1 CODE >30:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-44 text1 CODE >34:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-48 text1 CODE >35:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-4C text1 CODE >36:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-4E text1 CODE >37:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-4F text1 CODE >38:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-50 text1 CODE >39:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-58 text1 CODE >40:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-60 text1 CODE >41:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-61 text1 CODE >43:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-65 text1 CODE >44:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-69 text1 CODE >45:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-6B text1 CODE >46:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-6C text1 CODE >47:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-6D text1 CODE >48:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-76 text1 CODE >52:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-7A text1 CODE >53:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-7E text1 CODE >54:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-80 text1 CODE >55:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-81 text1 CODE >56:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-82 text1 CODE >57:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-8B text1 CODE >61:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-8F text1 CODE >62:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-91 text1 CODE >63:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-92 text1 CODE >64:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-94 text1 CODE >68:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-96 text1 CODE >69:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-97 text1 CODE >70:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-98 text1 CODE >71:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-A0 text1 CODE >72:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-A8 text1 CODE >73:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-A9 text1 CODE >32:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-BC text1 CODE >75:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Control de tiempo para horno UV-Guillermo Sandoval/Código/HornoUV.X/SelectorTiempo.c
-10B maintext CODE >53:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\main.c
-10B maintext CODE >56:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\main.c
-10E maintext CODE >62:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\main.c
-10F maintext CODE >65:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\main.c
-110 maintext CODE >76:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\main.c
-119 maintext CODE >78:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\main.c
-11C maintext CODE >79:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\main.c
-127 maintext CODE >80:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\main.c
-129 maintext CODE >81:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\main.c
-12A maintext CODE >82:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\main.c
-132 maintext CODE >87:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Control de tiempo para horno UV-Guillermo Sandoval\Código\HornoUV.X\main.c
-363 inittext CODE >3692:C:\Users\ponch\AppData\Local\Temp\sgec.s
-363 inittext CODE >3693:C:\Users\ponch\AppData\Local\Temp\sgec.s
-364 inittext CODE >3694:C:\Users\ponch\AppData\Local\Temp\sgec.s
-364 inittext CODE >3695:C:\Users\ponch\AppData\Local\Temp\sgec.s
-365 inittext CODE >3696:C:\Users\ponch\AppData\Local\Temp\sgec.s
-366 inittext CODE >3697:C:\Users\ponch\AppData\Local\Temp\sgec.s
-367 inittext CODE >3698:C:\Users\ponch\AppData\Local\Temp\sgec.s
-368 inittext CODE >3699:C:\Users\ponch\AppData\Local\Temp\sgec.s
+38 text1 CODE >27:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+38 text1 CODE >29:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+3D text1 CODE >30:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+44 text1 CODE >34:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+48 text1 CODE >35:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+4C text1 CODE >36:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+4E text1 CODE >37:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+4F text1 CODE >38:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+50 text1 CODE >39:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+58 text1 CODE >40:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+60 text1 CODE >41:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+61 text1 CODE >43:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+65 text1 CODE >44:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+69 text1 CODE >45:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+6B text1 CODE >46:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+6C text1 CODE >47:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+6D text1 CODE >48:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+76 text1 CODE >52:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+7A text1 CODE >53:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+7E text1 CODE >54:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+80 text1 CODE >55:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+81 text1 CODE >56:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+82 text1 CODE >57:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+8B text1 CODE >61:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+8F text1 CODE >62:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+91 text1 CODE >63:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+92 text1 CODE >64:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+94 text1 CODE >68:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+96 text1 CODE >69:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+97 text1 CODE >70:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+98 text1 CODE >71:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+A0 text1 CODE >72:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+A8 text1 CODE >73:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+A9 text1 CODE >32:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+BC text1 CODE >75:D:/OneDrive - Universidad Pedagogica Nacional/XiuaElectronics/Trabajos/Git MplabX/HornoUV/HornoUV.X/SelectorTiempo.c
+10B maintext CODE >53:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\main.c
+10B maintext CODE >56:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\main.c
+10E maintext CODE >62:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\main.c
+10F maintext CODE >65:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\main.c
+110 maintext CODE >76:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\main.c
+119 maintext CODE >78:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\main.c
+11C maintext CODE >79:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\main.c
+127 maintext CODE >80:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\main.c
+129 maintext CODE >81:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\main.c
+12A maintext CODE >82:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\main.c
+132 maintext CODE >87:D:\OneDrive - Universidad Pedagogica Nacional\XiuaElectronics\Trabajos\Git MplabX\HornoUV\HornoUV.X\main.c
+363 inittext CODE >3692:C:\Users\ponch\AppData\Local\Temp\scjk.s
+363 inittext CODE >3693:C:\Users\ponch\AppData\Local\Temp\scjk.s
+364 inittext CODE >3694:C:\Users\ponch\AppData\Local\Temp\scjk.s
+364 inittext CODE >3695:C:\Users\ponch\AppData\Local\Temp\scjk.s
+365 inittext CODE >3696:C:\Users\ponch\AppData\Local\Temp\scjk.s
+366 inittext CODE >3697:C:\Users\ponch\AppData\Local\Temp\scjk.s
+367 inittext CODE >3698:C:\Users\ponch\AppData\Local\Temp\scjk.s
+368 inittext CODE >3699:C:\Users\ponch\AppData\Local\Temp\scjk.s
 # %SYMTAB Section
 # An enumeration of all symbols in the program.
 # The beginning of the section is indicated by %SYMTAB.
@@ -418,10 +418,10 @@ _LATD 10F 0 ABS 0 - dist/default/production\HornoUV.X.production.o
 _LATE 110 0 ABS 0 - dist/default/production\HornoUV.X.production.o
 _WPUB 20D 0 ABS 0 - dist/default/production\HornoUV.X.production.o
 _WPUE 210 0 ABS 0 - dist/default/production\HornoUV.X.production.o
-___sp 0 0 STACK 2 stack C:\Users\ponch\AppData\Local\Temp\sgec.o
+___sp 0 0 STACK 2 stack C:\Users\ponch\AppData\Local\Temp\scjk.o
 _main 216 0 CODE 0 maintext dist/default/production\HornoUV.X.production.o
 btemp 7E 0 ABS 0 - dist/default/production\HornoUV.X.production.o
-start 3E 0 CODE 0 init C:\Users\ponch\AppData\Local\Temp\sgec.o
+start 3E 0 CODE 0 init C:\Users\ponch\AppData\Local\Temp\scjk.o
 _EUSART_Write 672 0 CODE 0 text4 dist/default/production\HornoUV.X.production.o
 __size_of_main 0 0 ABS 0 - dist/default/production\HornoUV.X.production.o
 __HbssCOMMON 0 0 ABS 0 bssCOMMON -
@@ -441,12 +441,12 @@ __Hpowerup 0 0 CODE 0 powerup -
 printf@c 28 0 BANK0 1 cstackBANK0 dist/default/production\HornoUV.X.production.o
 printf@f 22 0 BANK0 1 cstackBANK0 dist/default/production\HornoUV.X.production.o
 __size_of_SYSTEM_Initialize 0 0 ABS 0 - dist/default/production\HornoUV.X.production.o
-intlevel0 0 0 ENTRY 0 functab C:\Users\ponch\AppData\Local\Temp\sgec.o
-intlevel1 0 0 ENTRY 0 functab C:\Users\ponch\AppData\Local\Temp\sgec.o
-intlevel2 0 0 ENTRY 0 functab C:\Users\ponch\AppData\Local\Temp\sgec.o
-intlevel3 0 0 ENTRY 0 functab C:\Users\ponch\AppData\Local\Temp\sgec.o
-intlevel4 0 0 ENTRY 0 functab C:\Users\ponch\AppData\Local\Temp\sgec.o
-intlevel5 0 0 ENTRY 0 functab C:\Users\ponch\AppData\Local\Temp\sgec.o
+intlevel0 0 0 ENTRY 0 functab C:\Users\ponch\AppData\Local\Temp\scjk.o
+intlevel1 0 0 ENTRY 0 functab C:\Users\ponch\AppData\Local\Temp\scjk.o
+intlevel2 0 0 ENTRY 0 functab C:\Users\ponch\AppData\Local\Temp\scjk.o
+intlevel3 0 0 ENTRY 0 functab C:\Users\ponch\AppData\Local\Temp\scjk.o
+intlevel4 0 0 ENTRY 0 functab C:\Users\ponch\AppData\Local\Temp\scjk.o
+intlevel5 0 0 ENTRY 0 functab C:\Users\ponch\AppData\Local\Temp\scjk.o
 _RetmilSeg 526 0 CODE 0 text5 dist/default/production\HornoUV.X.production.o
 __size_of_INT_CallBack 0 0 ABS 0 - dist/default/production\HornoUV.X.production.o
 __LbssCOMMON 0 0 ABS 0 bssCOMMON -
@@ -478,8 +478,8 @@ __Lmaintext 0 0 ABS 0 maintext -
 ?_printf 22 0 BANK0 1 cstackBANK0 dist/default/production\HornoUV.X.production.o
 __LnvBANK0 0 0 ABS 0 nvBANK0 -
 __size_of_INT_SetInterruptHandler 0 0 ABS 0 - dist/default/production\HornoUV.X.production.o
-___stackhi 21EF 0 ABS 0 - C:\Users\ponch\AppData\Local\Temp\sgec.o
-___stacklo 2020 0 ABS 0 - C:\Users\ponch\AppData\Local\Temp\sgec.o
+___stackhi 21EF 0 ABS 0 - C:\Users\ponch\AppData\Local\Temp\scjk.o
+___stacklo 2020 0 ABS 0 - C:\Users\ponch\AppData\Local\Temp\scjk.o
 __size_ofi1___wmul 0 0 ABS 0 - dist/default/production\HornoUV.X.production.o
 _EUSART_Initialize 36A 0 CODE 0 text12 dist/default/production\HornoUV.X.production.o
 __size_of_INT_ISR 0 0 ABS 0 - dist/default/production\HornoUV.X.production.o
@@ -503,7 +503,7 @@ __pcstackBANK0 20 0 BANK0 1 cstackBANK0 dist/default/production\HornoUV.X.produc
 __end_of_printf 3F4 0 CODE 0 text2 dist/default/production\HornoUV.X.production.o
 _WDTCON 97 0 ABS 0 - dist/default/production\HornoUV.X.production.o
 i1___wmul@multiplicand 72 0 COMMON 1 cstackCOMMON dist/default/production\HornoUV.X.production.o
-___int_sp 0 0 STACK 2 stack C:\Users\ponch\AppData\Local\Temp\sgec.o
+___int_sp 0 0 STACK 2 stack C:\Users\ponch\AppData\Local\Temp\scjk.o
 i1___wmul 472 0 CODE 0 text27 dist/default/production\HornoUV.X.production.o
 __Hbank0 0 0 ABS 0 bank0 -
 __Hbank1 0 0 ABS 0 bank1 -
@@ -670,7 +670,7 @@ __CFG_BOREN$ON 0 0 ABS 0 - dist/default/production\HornoUV.X.production.o
 i1_EUSART_Write 686 0 CODE 0 text25 dist/default/production\HornoUV.X.production.o
 __HnvBANK0 0 0 ABS 0 nvBANK0 -
 __Lintentry 8 0 CODE 0 intentry -
-reset_vec 0 0 CODE 0 reset_vec C:\Users\ponch\AppData\Local\Temp\sgec.o
+reset_vec 0 0 CODE 0 reset_vec C:\Users\ponch\AppData\Local\Temp\scjk.o
 i1_printf 4B0 0 CODE 0 text23 dist/default/production\HornoUV.X.production.o
 __pdataBANK0 33 0 BANK0 1 dataBANK0 dist/default/production\HornoUV.X.production.o
 __size_of___wmul 0 0 ABS 0 - dist/default/production\HornoUV.X.production.o
