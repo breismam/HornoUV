@@ -183,20 +183,6 @@
 #define RC7_SetDigitalInput()    do { TRISCbits.TRISC7 = 1; } while(0)
 #define RC7_SetDigitalOutput()   do { TRISCbits.TRISC7 = 0; } while(0)
 
-// get/set Encendido aliases
-#define Encendido_TRIS                 TRISDbits.TRISD3
-#define Encendido_LAT                  LATDbits.LATD3
-#define Encendido_PORT                 PORTDbits.RD3
-#define Encendido_ANS                  ANSELDbits.ANSD3
-#define Encendido_SetHigh()            do { LATDbits.LATD3 = 1; } while(0)
-#define Encendido_SetLow()             do { LATDbits.LATD3 = 0; } while(0)
-#define Encendido_Toggle()             do { LATDbits.LATD3 = ~LATDbits.LATD3; } while(0)
-#define Encendido_GetValue()           PORTDbits.RD3
-#define Encendido_SetDigitalInput()    do { TRISDbits.TRISD3 = 1; } while(0)
-#define Encendido_SetDigitalOutput()   do { TRISDbits.TRISD3 = 0; } while(0)
-#define Encendido_SetAnalogMode()      do { ANSELDbits.ANSD3 = 1; } while(0)
-#define Encendido_SetDigitalMode()     do { ANSELDbits.ANSD3 = 0; } while(0)
-
 // get/set LedMin5 aliases
 #define LedMin5_TRIS                 TRISDbits.TRISD4
 #define LedMin5_LAT                  LATDbits.LATD4
