@@ -70,12 +70,12 @@ void PIN_MANAGER_Initialize(void)
     TRISA = 0xFF;
     TRISB = 0xF7;
     TRISC = 0xBF;
-    TRISD = 0x07;
+    TRISD = 0x0F;
 
     /**
     ANSELx registers
     */
-    ANSELD = 0xF7;
+    ANSELD = 0xFF;
     ANSELB = 0x08;
     ANSELE = 0x07;
     ANSELA = 0x3F;
@@ -97,8 +97,6 @@ void PIN_MANAGER_Initialize(void)
 
 
    
-    // Enable IOCI interrupt 
-    INTCONbits.IOCIE = 1; 
     
 }
   
