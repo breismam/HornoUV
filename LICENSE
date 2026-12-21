@@ -1,0 +1,102 @@
+NO-DERIVATIVES USE LICENSE (SOURCE-AVAILABLE)
+Version 1.0 - December 21, 2026
+
+Copyright (c) 2026 bard バルドとミチ
+            Breismam Alfonso Rueda Díaz
+            Xiua Electronics S.A.S.
+            https://xiuaelectronics.com
+All rights reserved, except for the permissions expressly granted below.
+
+1. DEFINITIONS
+"Software": the code, documentation, designs, data and other materials of the
+repository that contains this license.
+"Licensor": those named in the copyright notice above.
+"Derivative Work": any modification, adaptation, translation, port or fork that
+is published or distributed, and any product, service or work that
+incorporates, reuses or is based on parts of the Software.
+
+2. PERMISSIONS
+A non-exclusive, non-transferable license is granted, free of charge, to:
+a) view, download and study the Software;
+b) run and use the Software without modifying it, for personal or
+   educational use only (learning, teaching or research without charging
+   for the Software) and not for commercial purposes;
+c) redistribute exact, complete copies free of charge, keeping this license
+   and all notices.
+Configuration settings that the Software itself provides for (parameters and
+settings files) are not Derivative Works.
+
+3. RESTRICTIONS
+Without the Licensor's written authorization (section 4) you may not:
+a) create, publish or distribute Derivative Works;
+b) make commercial use of the Software or profit from it, directly or
+   indirectly (use it in a business, for clients or to generate income), or
+   sell, rent, sublicense or offer it, or a copy of it, as a product or
+   service of your own or of a third party;
+c) remove or alter the copyright, attribution or license notices;
+d) use the Software, in whole or in part, to train, fine-tune, evaluate or
+   improve artificial intelligence or machine learning models, or include it
+   in datasets for that purpose;
+e) copy, scrape or index the Software with bots, crawlers or automated agents
+   for the purposes of item d).
+Use of the Software by a person with an AI assistant, not for training
+purposes, is governed by section 2.
+
+4. PERMISSION AND COMPENSATION
+Anyone who wants to create a Derivative Work, or to use the Software beyond
+what is permitted, must ask in writing at the contact in section 11. The
+Licensor may accept, refuse or set conditions on the request. An authorization
+is valid only if it is in writing (signed, or confirmed by email from a
+Licensor contact) and states its scope and the compensation agreed: a one-time
+payment, royalties, a commercial license, credit or other terms. Silence, a
+public comment, a "like" or earlier use is not authorization.
+
+5. ATTRIBUTION
+Any public mention of the Software must credit the Licensor and the source
+repository.
+
+6. TRADEMARKS AND NAMES
+This license grants no rights in names, logos or trademarks, including "bard
+バルドとミチ", "Xiua Electronics" and "XiuaElectronics".
+
+7. THIRD-PARTY COMPONENTS
+Third-party libraries and dependencies keep their own licenses. This license
+does not modify or relicense them.
+
+8. NO WARRANTY AND LIMITATION OF LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. TO THE EXTENT PERMITTED BY LAW, THE LICENSOR IS NOT LIABLE FOR ANY
+DAMAGES ARISING FROM THE USE OF THE SOFTWARE. THE SOFTWARE IS NOT DESIGNED OR
+WARRANTED FOR SYSTEMS WHOSE FAILURE COULD HARM PEOPLE (FOR EXAMPLE, MEDICAL OR
+SAFETY DEVICES); ANYONE USING IT THAT WAY ASSUMES ALL RESPONSIBILITY.
+
+9. TERMINATION
+This license terminates automatically if you breach any of its conditions. On
+termination you must stop using the Software and delete all copies and
+unauthorized Derivative Works. Sections 3, 6, 8 and 10 survive.
+
+10. GOVERNING LAW
+This license is governed by the laws of the Republic of Colombia, including
+Law 23 of 1982 and Andean Community Decision 351 of 1993 on copyright. The
+courts of Bogotá D.C. have jurisdiction over any dispute. If this English text
+and the Spanish text differ, the Spanish text prevails.
+
+11. CONTACT FOR PERMISSIONS AND COMPENSATION
+Name:     Breismam Alfonso Rueda Díaz
+Company:  Xiua Electronics S.A.S., Bogotá, Colombia
+Website:  https://xiuaelectronics.com
+Email:    xiuaelectronics@gmail.com
+GitHub:   https://github.com/breismam
+
+12. GITHUB
+Nothing above limits the rights to view and fork public repositories granted
+by GitHub's Terms of Service. A fork does not authorize Derivative Works or
+any use outside this license.
+
+13. AI-ASSISTED DEVELOPMENT
+The Licensor may use artificial intelligence tools for part or all of the
+development of the Software. Such use does not transfer, assign or grant any
+AI provider, model developer or tool vendor any right, license, ownership or
+claim over the Software, and none of them may rely on it to claim rights over
+the Software, its derivatives or its use. The Licensor directs, reviews and
+approves the Software and retains all rights permitted by law.
